@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-09T01:02:30.886Z",
+  "generatedAt": "2026-12-10T01:02:02.978Z",
   "sourceStats": [
     {
       "name": "国内资讯后台",
       "port": 8787,
       "file": "D:\\jihuanshe-local-admin\\data\\posts.json",
-      "fileCount": 10387,
+      "fileCount": 10444,
       "apiCount": 0
     },
     {
       "name": "外网资讯后台",
       "port": 8877,
       "file": "D:\\foreign-news-backend\\data\\posts.json",
-      "fileCount": 12442,
+      "fileCount": 12808,
       "apiCount": 0
     },
     {
@@ -181,7 +181,7 @@
     }
   ],
   "officialStats": {
-    "generatedAt": "2026-12-09T01:00:57.275Z",
+    "generatedAt": "2026-12-10T01:01:01.020Z",
     "fromCache": true,
     "sourceStats": [
       {
@@ -190,9 +190,9 @@
         "url": "https://cf-vanguard.com/products/",
         "ok": true,
         "status": 200,
-        "count": 88,
+        "count": 91,
         "error": "",
-        "elapsedMs": 1150,
+        "elapsedMs": 1019,
         "retainedHistory": 61
       },
       {
@@ -203,7 +203,7 @@
         "status": 200,
         "count": 53,
         "error": "",
-        "elapsedMs": 461,
+        "elapsedMs": 400,
         "retainedHistory": 1
       },
       {
@@ -214,7 +214,7 @@
         "status": 200,
         "count": 17,
         "error": "",
-        "elapsedMs": 1630,
+        "elapsedMs": 2018,
         "retainedHistory": 5
       },
       {
@@ -225,7 +225,7 @@
         "status": 200,
         "count": 134,
         "error": "",
-        "elapsedMs": 2464,
+        "elapsedMs": 1416,
         "retainedHistory": 2
       },
       {
@@ -236,7 +236,7 @@
         "status": 200,
         "count": 14,
         "error": "",
-        "elapsedMs": 1979,
+        "elapsedMs": 1718,
         "retainedHistory": 5
       },
       {
@@ -247,7 +247,7 @@
         "status": 200,
         "count": 29,
         "error": "",
-        "elapsedMs": 802
+        "elapsedMs": 832
       },
       {
         "game_key": "ws",
@@ -257,7 +257,7 @@
         "status": 200,
         "count": 20,
         "error": "",
-        "elapsedMs": 3194,
+        "elapsedMs": 2298,
         "retainedHistory": 6
       },
       {
@@ -268,7 +268,7 @@
         "status": 200,
         "count": 90,
         "error": "",
-        "elapsedMs": 2817
+        "elapsedMs": 2255
       },
       {
         "game_key": "ygo",
@@ -278,7 +278,7 @@
         "status": 200,
         "count": 13,
         "error": "官网返回成功但没有解析到商品，沿用上次成功缓存",
-        "elapsedMs": 1615,
+        "elapsedMs": 1708,
         "usedCache": true
       },
       {
@@ -289,7 +289,7 @@
         "status": 200,
         "count": 249,
         "error": "",
-        "elapsedMs": 52044,
+        "elapsedMs": 55619,
         "retainedHistory": 3
       },
       {
@@ -300,7 +300,7 @@
         "status": 200,
         "count": 95,
         "error": "",
-        "elapsedMs": 2308
+        "elapsedMs": 2116
       },
       {
         "game_key": "dm",
@@ -310,7 +310,7 @@
         "status": 200,
         "count": 120,
         "error": "",
-        "elapsedMs": 4760,
+        "elapsedMs": 3834,
         "retainedHistory": 82
       },
       {
@@ -321,7 +321,7 @@
         "status": 200,
         "count": 120,
         "error": "",
-        "elapsedMs": 4169,
+        "elapsedMs": 3386,
         "retainedHistory": 81
       },
       {
@@ -332,7 +332,7 @@
         "status": 200,
         "count": 120,
         "error": "",
-        "elapsedMs": 3870,
+        "elapsedMs": 2982,
         "retainedHistory": 112
       },
       {
@@ -343,7 +343,7 @@
         "status": 200,
         "count": 6,
         "error": "",
-        "elapsedMs": 2382,
+        "elapsedMs": 2304,
         "retainedHistory": 1
       },
       {
@@ -354,7 +354,7 @@
         "status": 200,
         "count": 36,
         "error": "",
-        "elapsedMs": 10826,
+        "elapsedMs": 17104,
         "retainedHistory": 6
       },
       {
@@ -365,7 +365,7 @@
         "status": 200,
         "count": 122,
         "error": "0个详情失败，28个商品发售日未确认",
-        "elapsedMs": 11344,
+        "elapsedMs": 7866,
         "detailFailures": 0,
         "undated": 28,
         "retainedHistory": 74
@@ -378,7 +378,7 @@
         "status": 200,
         "count": 122,
         "error": "0个详情失败，27个商品发售日未确认",
-        "elapsedMs": 5775,
+        "elapsedMs": 6762,
         "detailFailures": 0,
         "undated": 27,
         "retainedHistory": 94
@@ -391,7 +391,7 @@
         "status": 200,
         "count": 122,
         "error": "0个详情失败，12个商品发售日未确认",
-        "elapsedMs": 11287,
+        "elapsedMs": 7823,
         "detailFailures": 0,
         "undated": 12,
         "retainedHistory": 70
@@ -404,7 +404,7 @@
         "status": 200,
         "count": 156,
         "error": "",
-        "elapsedMs": 4257,
+        "elapsedMs": 3318,
         "retainedHistory": 138
       },
       {
@@ -415,22 +415,22 @@
         "status": 200,
         "count": 6,
         "error": "",
-        "elapsedMs": 3403
+        "elapsedMs": 2538
       }
     ],
-    "count": 938
+    "count": 941
   },
-  "fromMemoryCache": true,
+  "fromMemoryCache": false,
   "fromDiskCache": false,
   "staleDiskCache": false,
   "totals": {
-    "posts": 22889,
-    "all": 1469,
-    "product": 1249,
-    "event": 220,
-    "news": 495,
-    "official": 1046,
-    "filtered": 1469
+    "posts": 23312,
+    "all": 1477,
+    "product": 1256,
+    "event": 221,
+    "news": 498,
+    "official": 1050,
+    "filtered": 1477
   },
   "brands": [
     "宝可梦",
@@ -922,9 +922,9 @@
     },
     {
       "month": "2026-09",
-      "product": 45,
+      "product": 46,
       "event": 11,
-      "total": 56
+      "total": 57
     },
     {
       "month": "2026-10",
@@ -934,33 +934,33 @@
     },
     {
       "month": "2026-11",
-      "product": 72,
+      "product": 73,
       "event": 25,
-      "total": 97
+      "total": 98
     },
     {
       "month": "2026-12",
       "product": 64,
-      "event": 17,
-      "total": 81
+      "event": 18,
+      "total": 82
     },
     {
       "month": "2027-01",
-      "product": 32,
+      "product": 34,
       "event": 0,
-      "total": 32
+      "total": 34
     },
     {
       "month": "2027-02",
-      "product": 24,
+      "product": 26,
       "event": 0,
-      "total": 24
+      "total": 26
     },
     {
       "month": "2027-03",
-      "product": 11,
+      "product": 12,
       "event": 0,
-      "total": 11
+      "total": 12
     },
     {
       "month": "2027-04",
@@ -50998,10 +50998,9 @@
         "8877:9a21dc6a205b5a5f",
         "8877:4b2945606ed45b99",
         "8877:139dcfa7c193a7a0",
-        "official:pkm:fd07046e",
-        "official:pkm:73d8c4e0"
+        "official:pkm:fd07046e"
       ],
-      "title": "宝可梦硬币收藏册 30周年庆典",
+      "title": "宝可梦集换式卡牌游戏 30周年庆典卡牌展示套套装",
       "type": "补充包",
       "city": "",
       "address": "",
@@ -51010,8 +51009,8 @@
       "people": "",
       "confidence": 99,
       "reason": "发售时间 2026年9月16日",
-      "postCount": 32,
-      "generatedTitle": "宝可梦硬币收藏册 30周年庆典",
+      "postCount": 31,
+      "generatedTitle": "宝可梦集换式卡牌游戏 30周年庆典卡牌展示套套装",
       "sourceTypes": [
         "news",
         "official"
@@ -51413,6 +51412,49 @@
         "official:pkm:a8a701ec"
       ],
       "generatedTitle": "宝可梦伤害指示物收纳盒 30周年庆典",
+      "sourceTypes": [
+        "official"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:pkm:16beb57a",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2026-09-16",
+      "endDate": "2026-09-16",
+      "precision": "day",
+      "brand": "宝可梦",
+      "language": "简中",
+      "title": "宝可梦硬币收藏册 30周年庆典",
+      "type": "商品套装",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 98,
+      "reason": "发售时间 2026年9月16日",
+      "postCount": 1,
+      "sourceName": "宝可梦简中官网",
+      "sourceUrl": "https://www.pokemon.cn/tcg/product/21608.html",
+      "sources": [
+        {
+          "type": "official",
+          "name": "宝可梦简中官网",
+          "url": "https://www.pokemon.cn/tcg/product/21608.html"
+        }
+      ],
+      "officialSourceUrl": "https://www.pokemon.cn/tcg-home",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "商品名称：宝可梦硬币收藏册 30周年庆典发售时间 2026年9月16日10时起建议零售价 40元商品内容硬币收藏册 1本 ※本文图片均系商品设计效果图，仅供参考，请以实物为准。 最新资讯宝可梦30周年上海盛典欢庆继续！ 更多卡牌活动即将开启 Event 2026-12-09 宝可梦30周年上海盛典更多精彩活动即将开启！ Campaign 2026-12-09 宝可梦卡牌城市赛2026年第五赛季第五批报名信息 Event 2026-12-",
+      "postKeys": [
+        "official:pkm:73d8c4e0"
+      ],
+      "generatedTitle": "宝可梦硬币收藏册 30周年庆典",
       "sourceTypes": [
         "official"
       ],
@@ -52391,48 +52433,6 @@
       "titleIsManual": false
     },
     {
-      "id": "official:gundam:7cbabcd2",
-      "kind": "product",
-      "sourceType": "official",
-      "date": "2026-09-26",
-      "endDate": "2026-09-26",
-      "precision": "day",
-      "brand": "高达",
-      "title": "Raging Onslaught [ST12]",
-      "type": "构筑/预组",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "発売日 2026.9.26",
-      "postCount": 1,
-      "sourceName": "官网巡查 gundam",
-      "sourceUrl": "https://www.gundam-gcg.com/jp/products/st12.html",
-      "sources": [
-        {
-          "type": "official",
-          "name": "官网巡查 gundam",
-          "url": "https://www.gundam-gcg.com/jp/products/st12.html"
-        }
-      ],
-      "officialSourceUrl": "https://www.gundam-gcg.com/jp/products/list.php",
-      "backendPort": "",
-      "status": "official",
-      "publishedAt": "",
-      "image": "",
-      "excerpt": "Raging Onslaught [ST12] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">¥9,900(税込) デッキ Raging Onslaught [ST12] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) デッキ <img src=\"/gcg/bccard/jp/news/2026/07/15/MWrTCvRLEHTlxVFz/ST13_lis",
-      "postKeys": [
-        "official:gundam:5c76ced9"
-      ],
-      "generatedTitle": "Raging Onslaught [ST12]",
-      "sourceTypes": [
-        "official"
-      ],
-      "titleIsManual": false
-    },
-    {
       "id": "official:gundam:603f5612",
       "kind": "product",
       "sourceType": "official",
@@ -52464,7 +52464,7 @@
       "status": "official",
       "publishedAt": "",
       "image": "",
-      "excerpt": "Silent Barrage [ST13] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">￥1,650(税込) デッキ Silent Barrage [ST13] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) デッキ <img src=\"/gcg/bccard/jp/news/2026/07/15/yNaNcmM2LBunjig1/ST11_list_th",
+      "excerpt": "Silent Barrage [ST13] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">¥9,900(税込) デッキ Silent Barrage [ST13] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) デッキ <img src=\"/gcg/bccard/jp/news/2026/07/15/yNaNcmM2LBunjig1/ST11_list_th",
       "postKeys": [
         "official:gundam:74ab8f8d"
       ],
@@ -52506,11 +52506,53 @@
       "status": "official",
       "publishedAt": "",
       "image": "",
-      "excerpt": "Aquatic Assault [ST11] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">￥1,650(税込) デッキ Aquatic Assault [ST11] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) 前のページ 1/5 <a hre",
+      "excerpt": "Aquatic Assault [ST11] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">￥1,650(税込) デッキ Aquatic Assault [ST11] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) デッキ <img src=\"/gcg/bccard/jp/news/2026/07/15/2HnPBn4UrpuEBsiS/ST12_list_",
       "postKeys": [
         "official:gundam:d41583cd"
       ],
       "generatedTitle": "Aquatic Assault [ST11]",
+      "sourceTypes": [
+        "official"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:gundam:7cbabcd2",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2026-09-26",
+      "endDate": "2026-09-26",
+      "precision": "day",
+      "brand": "高达",
+      "title": "Raging Onslaught [ST12]",
+      "type": "构筑/预组",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "発売日 2026.9.26",
+      "postCount": 1,
+      "sourceName": "官网巡查 gundam",
+      "sourceUrl": "https://www.gundam-gcg.com/jp/products/st12.html",
+      "sources": [
+        {
+          "type": "official",
+          "name": "官网巡查 gundam",
+          "url": "https://www.gundam-gcg.com/jp/products/st12.html"
+        }
+      ],
+      "officialSourceUrl": "https://www.gundam-gcg.com/jp/products/list.php",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "Raging Onslaught [ST12] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) =\"cardInfoTxt\">￥1,650(税込) デッキ Raging Onslaught [ST12] 発売日 2026.9.26 メーカー希望小売価格 ￥1,650(税込) 前のページ 1/5 <a hre",
+      "postKeys": [
+        "official:gundam:5c76ced9"
+      ],
+      "generatedTitle": "Raging Onslaught [ST12]",
       "sourceTypes": [
         "official"
       ],
@@ -53886,7 +53928,7 @@
       "status": "official",
       "publishedAt": "",
       "image": "",
-      "excerpt": "商品名：宝可梦卡牌嗨皮卡组训练家的宝可梦发售日 2026年10月16日10时起建议零售价 20元商品内容卡组（60张） 1套 ※火箭队的超梦ex、竹兰的烈咬陆鲨ex、小霞的暴鲤龙、阿响的火暴兽卡组随机封入1组。有机会出现平卡卡组与闪卡卡组，平卡卡组与闪卡卡组的卡牌内容相同，加工不同。其中闪卡卡组的出现概率1.6%，平卡卡组与闪卡卡组内每种卡组等比生产。 卡组玩法介绍 1张玩家入门指南 1张伤害指示物 1板最新资讯宝可梦卡牌城市赛2026",
+      "excerpt": "商品名：宝可梦卡牌嗨皮卡组训练家的宝可梦发售日 2026年10月16日10时起建议零售价 20元商品内容卡组（60张） 1套 ※火箭队的超梦ex、竹兰的烈咬陆鲨ex、小霞的暴鲤龙、阿响的火暴兽卡组随机封入1组。有机会出现平卡卡组与闪卡卡组，平卡卡组与闪卡卡组的卡牌内容相同，加工不同。其中闪卡卡组的出现概率1.6%，平卡卡组与闪卡卡组内每种卡组等比生产。 卡组玩法介绍 1张玩家入门指南 1张伤害指示物 1板最新资讯宝可梦30周年上海盛典欢",
       "postKeys": [
         "official:pkm:9ab160a0"
       ],
@@ -58789,7 +58831,7 @@
       "status": "official",
       "publishedAt": "",
       "image": "",
-      "excerpt": "商品名：黑白专题能量套装发售时间 2026年11月6日10时起建议零售价 39元/包商品内容 1. “黑雷奔流”/“白焰迸涌”补充包（5张） 3包 2. 对应属性的黑白专题能量包 1包 ※草、雷、斗、钢属性能量套装封入“黑雷奔流”补充包，火、水、超、恶能量套装封入“白焰迸涌”补充包。 ※黑白专题能量包封入4张对应属性的黑白专题基本能量卡（内含1张闪卡）和1张随机训练家闪卡。 最新资讯宝可梦卡牌城市赛2026年第五赛季第五批报名信息 Ev",
+      "excerpt": "商品名：黑白专题能量套装发售时间 2026年11月6日10时起建议零售价 39元/包商品内容 1. “黑雷奔流”/“白焰迸涌”补充包（5张） 3包 2. 对应属性的黑白专题能量包 1包 ※草、雷、斗、钢属性能量套装封入“黑雷奔流”补充包，火、水、超、恶能量套装封入“白焰迸涌”补充包。 ※黑白专题能量包封入4张对应属性的黑白专题基本能量卡（内含1张闪卡）和1张随机训练家闪卡。 最新资讯宝可梦30周年上海盛典欢庆继续！ 更多卡牌活动即将开启",
       "postKeys": [
         "official:pkm:30d2fa70"
       ],
@@ -60323,25 +60365,23 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "mixed",
+      "sourceType": "news",
       "id": "product:宝可梦:2026-11-20:组牌对战盒",
       "kind": "product",
       "date": "2026-11-20",
       "endDate": "2026-11-20",
       "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
       "brand": "宝可梦",
-      "sourceName": "宝可梦美国官网集换卡牌与周边 + 宝可梦简中官网",
-      "sourceUrl": "https://www.pokemon.cn/tcg/product/24659.html",
+      "sourceName": "宝可梦美国官网集换卡牌与周边",
+      "sourceUrl": "https://www.pokemon.com/us/news/pokemon-tcg-mega-evolution-delta-reign-product-showcase",
       "sources": [
         {
           "type": "news",
           "name": "宝可梦美国官网集换卡牌与周边",
           "url": "https://www.pokemon.com/us/news/pokemon-tcg-mega-evolution-delta-reign-product-showcase"
-        },
-        {
-          "type": "official",
-          "name": "宝可梦简中官网",
-          "url": "https://www.pokemon.cn/tcg/product/24659.html"
         }
       ],
       "backendPort": 8877,
@@ -60350,10 +60390,9 @@
       "image": "",
       "excerpt": "#热点资讯##宝可梦# 宝可梦集换式卡牌游戏「Mega进化—三角洲霸主」扩展包将于2026年11月6日发售，收录超过135张卡牌。 补充包展示盒含36包补充包，每包10张卡及1张基本能量；精英训练家盒含9包补充包、盖欧卡全图鉴闪卡、卡套、能量卡、伤害指示物骰子、硬币和玩家指南；宝可梦中心精英训练家盒升级为11包并额外收录带宝可梦中心标志的盖欧卡闪卡。 组牌对战盒预计11月20日上市，包含40张可直接游玩的牌组、4包补充包和宝可梦TCG ",
       "postKeys": [
-        "8877:pokemon-us-https-www-pokemon-com-us-news-pokemon-tcg-mega-evolution-delta-reign-product-showcase",
-        "official:pkm:ef775aba"
+        "8877:pokemon-us-https-www-pokemon-com-us-news-pokemon-tcg-mega-evolution-delta-reign-product-showcase"
       ],
-      "title": "宝可梦9格卡牌收藏活页 30周年庆典",
+      "title": "组牌对战盒",
       "type": "商品套装",
       "city": "",
       "address": "",
@@ -60361,14 +60400,55 @@
       "prize": "",
       "people": "",
       "confidence": 99,
+      "reason": "11月20日",
+      "postCount": 1,
+      "generatedTitle": "组牌对战盒",
+      "sourceTypes": [
+        "news"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:pkm:ca2399ca",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2026-11-20",
+      "endDate": "2026-11-20",
+      "precision": "day",
+      "brand": "宝可梦",
+      "language": "简中",
+      "title": "宝可梦9格卡牌收藏活页 30周年庆典",
+      "type": "补充包",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 98,
       "reason": "发售时间 2026年11月20日",
-      "postCount": 2,
+      "postCount": 1,
+      "sourceName": "宝可梦简中官网",
+      "sourceUrl": "https://www.pokemon.cn/tcg/product/24659.html",
+      "sources": [
+        {
+          "type": "official",
+          "name": "宝可梦简中官网",
+          "url": "https://www.pokemon.cn/tcg/product/24659.html"
+        }
+      ],
+      "officialSourceUrl": "https://www.pokemon.cn/tcg-home",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "商品名称：宝可梦9格卡牌收藏活页 30周年庆典发售时间 2026年11月20日10时起建议零售价 30元商品内容内含分隔页1张、9格卡牌收藏活页10张最新资讯宝可梦30周年上海盛典欢庆继续！ 更多卡牌活动即将开启 Event 2026-12-09 宝可梦30周年上海盛典更多精彩活动即将开启！ Campaign 2026-12-09 宝可梦卡牌城市赛2026年第五赛季第五批报名信息 Event 2026-12-07 超越极限，划破长空！ ",
+      "postKeys": [
+        "official:pkm:ef775aba"
+      ],
       "generatedTitle": "宝可梦9格卡牌收藏活页 30周年庆典",
       "sourceTypes": [
-        "news",
         "official"
       ],
-      "language": "简中",
       "titleIsManual": false
     },
     {
@@ -63906,8 +63986,13 @@
       "reservationTo": "",
       "brand": "影之诗",
       "sourceName": "影之诗进化对决",
-      "sourceUrl": "https://www.bilibili.com/opus/1279410200606933011",
+      "sourceUrl": "https://www.bilibili.com/opus/1279781285766627332",
       "sources": [
+        {
+          "type": "news",
+          "name": "影之诗进化对决",
+          "url": "https://www.bilibili.com/opus/1279781285766627332"
+        },
         {
           "type": "news",
           "name": "影之诗进化对决",
@@ -63976,10 +64061,11 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "#热点资讯##影之诗# 《学院大乱斗》收录卡介绍 “钟声将引向全新的境界。” 今天为大家带来的是，2026年12月11日即将发售的补充包《学院大乱斗》中即将登场的卡牌： 《学院大乱斗》收录卡介绍",
       "postKeys": [
+        "8787:1279781285766627332",
         "8787:1279410200606933011",
         "8787:1279039115439898629",
         "8787:1277925859948232713",
@@ -64003,7 +64089,7 @@
       "people": "",
       "confidence": 99,
       "reason": "2026年12月11日",
-      "postCount": 13,
+      "postCount": 14,
       "generatedTitle": "补充包「学院大乱斗」",
       "sourceTypes": [
         "news"
@@ -64628,6 +64714,98 @@
     },
     {
       "sourceType": "news",
+      "id": "product:幻兽帕鲁卡牌:2026-12-18:凌跃天际蓝紫",
+      "kind": "product",
+      "date": "2026-12-18",
+      "endDate": "2026-12-18",
+      "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
+      "brand": "幻兽帕鲁卡牌",
+      "sourceName": "b站幻兽帕鲁简中",
+      "sourceUrl": "https://www.bilibili.com/opus/1279656302249771027",
+      "sources": [
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1279656302249771027"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1278914131920945171"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1277800876405162000"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1277058706012372999"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1276316535686692883"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1275574365312778256"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1275203280140501024"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1274553881117851683"
+        },
+        {
+          "type": "news",
+          "name": "b站幻兽帕鲁简中",
+          "url": "https://www.bilibili.com/opus/1274182795901534215"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "published",
+      "publishedAt": "2026-12-09",
+      "image": "",
+      "excerpt": "#热点资讯# 【每日一卡】 幻兽帕鲁卡牌游戏将于2026年12月18日发售的预构筑卡组「凌跃天际蓝·紫」 其中收录—— 「灵魂」（CSOUL-035） 「灵魂」（CSOUL-040）",
+      "postKeys": [
+        "8787:1279656302249771027",
+        "8787:1278914131920945171",
+        "8787:1277800876405162000",
+        "8787:1277058706012372999",
+        "8787:1276316535686692883",
+        "8787:1275574365312778256",
+        "8787:1275203280140501024",
+        "8787:1274553881117851683",
+        "8787:1274182795901534215"
+      ],
+      "title": "凌跃天际蓝·紫",
+      "type": "构筑/预组",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2026年12月18日",
+      "postCount": 9,
+      "generatedTitle": "凌跃天际蓝·紫",
+      "sourceTypes": [
+        "news"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "sourceType": "news",
       "id": "product:幻兽帕鲁卡牌:2026-12-18:凌跃天际红绿",
       "kind": "product",
       "date": "2026-12-18",
@@ -64701,92 +64879,6 @@
       "reason": "2026年12月18日",
       "postCount": 7,
       "generatedTitle": "凌跃天际红·绿",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:幻兽帕鲁卡牌:2026-12-18:凌跃天际蓝紫",
-      "kind": "product",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "幻兽帕鲁卡牌",
-      "sourceName": "b站幻兽帕鲁简中",
-      "sourceUrl": "https://www.bilibili.com/opus/1278914131920945171",
-      "sources": [
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1278914131920945171"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1277800876405162000"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1277058706012372999"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1276316535686692883"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1275574365312778256"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1275203280140501024"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1274553881117851683"
-        },
-        {
-          "type": "news",
-          "name": "b站幻兽帕鲁简中",
-          "url": "https://www.bilibili.com/opus/1274182795901534215"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-12-07",
-      "image": "",
-      "excerpt": "#热点资讯# 【每日一卡】 幻兽帕鲁卡牌游戏将于2026年12月18日发售的预构筑卡组「凌跃天际蓝·紫」 其中收录—— 「唤来胜利之风-霜歌龙」（CTD04-006） 「大型天花板吊灯」（CTD04-018）",
-      "postKeys": [
-        "8787:1278914131920945171",
-        "8787:1277800876405162000",
-        "8787:1277058706012372999",
-        "8787:1276316535686692883",
-        "8787:1275574365312778256",
-        "8787:1275203280140501024",
-        "8787:1274553881117851683",
-        "8787:1274182795901534215"
-      ],
-      "title": "凌跃天际蓝·紫",
-      "type": "构筑/预组",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2026年12月18日",
-      "postCount": 8,
-      "generatedTitle": "凌跃天际蓝·紫",
       "sourceTypes": [
         "news"
       ],
@@ -64923,6 +65015,110 @@
       "titleIsManual": false
     },
     {
+      "sourceType": "news",
+      "id": "product:WS黑白双翼:2026-12-18:ぱれっと",
+      "kind": "product",
+      "date": "2026-12-18",
+      "endDate": "2026-12-18",
+      "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
+      "brand": "WS黑白双翼",
+      "sourceName": "b站Bushiroad_TCG",
+      "sourceUrl": "https://www.bilibili.com/opus/1279749101476380707",
+      "sources": [
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1279749101476380707"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1277152720706338854"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1277152630510977040"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1276786381504380964"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1276410674915835909"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1276410593285242888"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1275296051471843351"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1274924966292226057"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1274553926225494024"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1274183167432982552"
+        },
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1274182815250907193"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "draft",
+      "publishedAt": "2026-12-09",
+      "image": "",
+      "excerpt": "#热点资讯##WS黑白双翼##WSR##Weiß Schwarz Rose# 2026年12月18日发售的TCG Weiß Schwarz Rose|黑白双翼Rose 补充包 「ぱれっと」 收录卡公开！",
+      "postKeys": [
+        "8787:1279749101476380707",
+        "8787:1277152720706338854",
+        "8787:1277152630510977040",
+        "8787:1276786381504380964",
+        "8787:1276410674915835909",
+        "8787:1276410593285242888",
+        "8787:1275296051471843351",
+        "8787:1274924966292226057",
+        "8787:1274553926225494024",
+        "8787:1274183167432982552",
+        "8787:1274182815250907193"
+      ],
+      "title": "补充包「ぱれっと」",
+      "type": "补充包",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2026年12月18日",
+      "postCount": 11,
+      "generatedTitle": "补充包「ぱれっと」",
+      "sourceTypes": [
+        "news"
+      ],
+      "titleIsManual": false
+    },
+    {
       "sourceType": "mixed",
       "id": "product:WS黑白双翼:2026-12-18:超辉夜姬！",
       "kind": "product",
@@ -64933,6 +65129,11 @@
       "sourceName": "b站Bushiroad_TCG + 官网巡查 ws",
       "sourceUrl": "https://ws-tcg.com/products/cpk_pb/",
       "sources": [
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1279672814237908997"
+        },
         {
           "type": "news",
           "name": "b站Bushiroad_TCG",
@@ -64991,10 +65192,11 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "#热点资讯##WS黑白双翼##超辉夜姬！# 2026年12月18日发售的TCG Weiß Schwarz|黑白双翼补充包 「超辉夜姬！」收录卡公开！",
       "postKeys": [
+        "8787:1279672814237908997",
         "8787:1279301346836611097",
         "8787:1277816898753396787",
         "8787:1277447956762460168",
@@ -65016,109 +65218,11 @@
       "people": "",
       "confidence": 99,
       "reason": "発売日：2026年12月18日",
-      "postCount": 11,
+      "postCount": 12,
       "generatedTitle": "高级补充包 超辉夜姬！",
       "sourceTypes": [
         "news",
         "official"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:WS黑白双翼:2026-12-18:ぱれっと",
-      "kind": "product",
-      "date": "2026-12-18",
-      "endDate": "2026-12-18",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "WS黑白双翼",
-      "sourceName": "b站Bushiroad_TCG",
-      "sourceUrl": "https://www.bilibili.com/opus/1277152720706338854",
-      "sources": [
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1277152720706338854"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1277152630510977040"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1276786381504380964"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1276410674915835909"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1276410593285242888"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1275296051471843351"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1274924966292226057"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1274553926225494024"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1274183167432982552"
-        },
-        {
-          "type": "news",
-          "name": "b站Bushiroad_TCG",
-          "url": "https://www.bilibili.com/opus/1274182815250907193"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-02",
-      "image": "",
-      "excerpt": "#热点资讯##WS黑白双翼##WSR##Weiß Schwarz Rose# 2026年12月18日发售的TCG Weiß Schwarz Rose|黑白双翼Rose 补充包 「ぱれっと」 收录卡公开！",
-      "postKeys": [
-        "8787:1277152720706338854",
-        "8787:1277152630510977040",
-        "8787:1276786381504380964",
-        "8787:1276410674915835909",
-        "8787:1276410593285242888",
-        "8787:1275296051471843351",
-        "8787:1274924966292226057",
-        "8787:1274553926225494024",
-        "8787:1274183167432982552",
-        "8787:1274182815250907193"
-      ],
-      "title": "补充包「ぱれっと」",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2026年12月18日",
-      "postCount": 10,
-      "generatedTitle": "补充包「ぱれっと」",
-      "sourceTypes": [
-        "news"
       ],
       "titleIsManual": false
     },
@@ -65838,8 +65942,13 @@
       "reservationTo": "",
       "brand": "卡片战斗先导者",
       "sourceName": "b站卡片战斗先导者",
-      "sourceUrl": "https://www.bilibili.com/opus/1279347064617041922",
+      "sourceUrl": "https://www.bilibili.com/opus/1279718149785124869",
       "sources": [
+        {
+          "type": "news",
+          "name": "b站卡片战斗先导者",
+          "url": "https://www.bilibili.com/opus/1279718149785124869"
+        },
         {
           "type": "news",
           "name": "b站卡片战斗先导者",
@@ -65868,10 +65977,11 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "image": "",
-      "excerpt": "#热点资讯##卡片战斗先导者# 2026年12月25日发售的卡片战斗先导者简体中文版最新补充包DZ-BT16「命运星战」收录的—— 「征标舰队最前线龙」(R） 「充沛龙」(R） 「乘浪猛袭龙」(R） 「飞溅小萝卜」(R） 「赫月的极大魔法雷茵达特・伽尔瓦通」(R） 「我的星愿莉艾拉」(R） 「想让思绪向远方展翅芙拉尔」(R） 「小甜甜大?妹妹卡薇」(R） 「摸索招牌姿势谢尔谢娅」(R） 「绝对爱心宣言芙拉温」(R）",
+      "excerpt": "#热点资讯##卡片战斗先导者# 2026年12月25日发售的卡片战斗先导者简体中文版最新补充包DZ-BT16「命运星战」收录的—— 「飞空斧枪龙」(RR） 「月华忍妖露露贝尔」(RR） 「杜林危指龙」(RR） 「殴挞罪之玛门」(RR） 「新人堕狱警帕西娅」(RR） 「蒸汽淑女拉斯皮」(RR） 「先鞭痛击的时空巨兵」(RR） 「闪击销售员泽尔维斯特」(RR） 「花雨天使」(RR） 「真意的骑士梅纳杜克」(RR） 「芳花队柯尔卡」(RR） ",
       "postKeys": [
+        "8787:1279718149785124869",
         "8787:1279347064617041922",
         "8787:1278975979400724486",
         "8787:1278604894265147560",
@@ -65887,7 +65997,7 @@
       "people": "",
       "confidence": 99,
       "reason": "2026年12月25日",
-      "postCount": 5,
+      "postCount": 6,
       "generatedTitle": "补充包「命运星战」【DZ-BT16】",
       "sourceTypes": [
         "news"
@@ -65905,6 +66015,11 @@
       "sourceName": "b站Bushiroad_TCG + 官网巡查 ws",
       "sourceUrl": "https://ws-tcg.com/products/azl_vol3_bp/",
       "sources": [
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1279672204388204562"
+        },
         {
           "type": "news",
           "name": "b站Bushiroad_TCG",
@@ -65942,11 +66057,12 @@
         }
       ],
       "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-12-08",
+      "status": "draft",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "#热点资讯##WS黑白双翼##碧蓝航线# 2026年12月25日发售的TCG Weiß Schwarz|黑白双翼补充包 「碧蓝航线 Vol.3」收录卡公开！",
       "postKeys": [
+        "8787:1279672204388204562",
         "8787:1279301621676769298",
         "8787:1277817117825040392",
         "8787:1277448317531324422",
@@ -65964,7 +66080,7 @@
       "people": "",
       "confidence": 99,
       "reason": "発売日：2026年12月25日",
-      "postCount": 7,
+      "postCount": 8,
       "generatedTitle": "补充包 碧蓝航线 Vol.3",
       "sourceTypes": [
         "news",
@@ -66148,6 +66264,50 @@
       ],
       "generatedTitle": "《数码宝贝卡牌对战》简体中文版“超!驯兽师对战会”-冬季上海站",
       "originalTitle": "《数码宝贝卡牌对战》简体中文版“超!驯兽师对战会”-冬季上海站情报公开",
+      "titleIsManual": false
+    },
+    {
+      "sourceType": "news",
+      "id": "event:游戏王:2026-12-26:中国大陆游戏王巡回赛2026简体中文第六站——杭州站",
+      "kind": "event",
+      "date": "2026-12-26",
+      "endDate": "2026-12-26",
+      "time": "",
+      "precision": "day",
+      "brand": "游戏王",
+      "title": "中国大陆「游戏王」巡回赛2026 简体中文第六站——杭州站",
+      "type": "巡回赛",
+      "city": "杭州",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "官方巡回赛（人数待补）",
+      "peopleCount": 100,
+      "peopleReason": "游戏王简中官方巡回赛",
+      "confidence": 99,
+      "reason": "2026年12月26日-12",
+      "postCount": 1,
+      "sourceName": "游戏王简中官方 / 一起来决斗",
+      "sourceUrl": "https://www.bilibili.com/opus/1279764576224673907",
+      "sources": [
+        {
+          "type": "news",
+          "name": "游戏王简中官方 / 一起来决斗",
+          "url": "https://www.bilibili.com/opus/1279764576224673907"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "published",
+      "publishedAt": "2026-12-09",
+      "image": "",
+      "excerpt": "#热点资讯##游戏王# 2026年12月26日-12月27日，中国大陆「游戏王」巡回赛2026 简体中文第六站——杭州站将盛大开展。",
+      "postKeys": [
+        "8787:1279764576224673907"
+      ],
+      "sourceTypes": [
+        "news"
+      ],
+      "generatedTitle": "中国大陆「游戏王」巡回赛2026 简体中文第六站——杭州站",
       "titleIsManual": false
     },
     {
@@ -66464,8 +66624,13 @@
       "reservationTo": "",
       "brand": "游戏王",
       "sourceName": "b站游戏王简中 + NW游戏王区",
-      "sourceUrl": "https://www.bilibili.com/opus/1277909109535932448",
+      "sourceUrl": "https://www.bilibili.com/opus/1279779997321527297",
       "sources": [
+        {
+          "type": "news",
+          "name": "b站游戏王简中",
+          "url": "https://www.bilibili.com/opus/1279779997321527297"
+        },
         {
           "type": "news",
           "name": "b站游戏王简中",
@@ -66604,10 +66769,11 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "#热点资讯##游戏王# 游☆戏☆王源绘典藏包（简体中文版） ，12月26日发售！ 一切决斗，都从这里开始。 两者宿命交汇之时，传说将再度苏醒。 入手本款卡包，可从官方微博/bilibili或小程序《一起来决斗》查询并联系官方认证店铺。 本次为大家带来游☆戏☆王源绘典藏包（简体中文版）收录部分卡片预览：",
       "postKeys": [
+        "8787:1279779997321527297",
         "8787:1277909109535932448",
         "8787:1277839531102437385",
         "8787:1277831800159207430",
@@ -66645,7 +66811,7 @@
       "people": "",
       "confidence": 99,
       "reason": "2026年12月26日",
-      "postCount": 27,
+      "postCount": 28,
       "generatedTitle": "遊☆戯☆王源绘典藏包（简体中文版）",
       "sourceTypes": [
         "news"
@@ -66911,7 +67077,7 @@
       "status": "official",
       "publishedAt": "",
       "image": "",
-      "excerpt": "ストレージボックス＆リソースカードセットEX 02[EVX15] 発売日 2027.1.9 メーカー希望小売価格 ¥1,980(税込) \"cardInfoTxt\">¥990(税込) 周辺アイテム ストレージボックス＆リソースカードセットEX 02[EVX15] 発売日 2027.1.9 メーカー希望小売価格 ¥1,980(税込) 周辺アイテム <img src=\"/gcg/bccard/jp/news/2026/10/26/zUVlkG",
+      "excerpt": "ストレージボックス＆リソースカードセットEX 02[EVX15] 発売日 2027.1.9 メーカー希望小売価格 ¥1,980(税込) \"cardInfoTxt\">¥990(税込) 周辺アイテム ストレージボックス＆リソースカードセットEX 02[EVX15] 発売日 2027.1.9 メーカー希望小売価格 ¥1,980(税込) 周辺アイテム <img src=\"/gcg/bccard/jp/news/2026/10/16/UVtvgS",
       "postKeys": [
         "official:gundam:fd292901"
       ],
@@ -67400,6 +67566,92 @@
       "generatedTitle": "幻惑の綺羅星",
       "sourceTypes": [
         "news"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:vg:77365e57",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2027-01-22",
+      "endDate": "2027-01-22",
+      "precision": "day",
+      "brand": "卡片战斗先导者",
+      "title": "特别系列【VG-VL-SS01】 「突破起始卡组 導夢アルカ」",
+      "type": "构筑/预组",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2027/01/22",
+      "postCount": 1,
+      "sourceName": "官网巡查 vg",
+      "sourceUrl": "https://cf-vanguard.com/products/trial/vl-ss01/",
+      "sources": [
+        {
+          "type": "official",
+          "name": "官网巡查 vg",
+          "url": "https://cf-vanguard.com/products/trial/vl-ss01/"
+        }
+      ],
+      "officialSourceUrl": "https://cf-vanguard.com/products/",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "構築済みデッキ 【VG-VL-SS01】 スペシャルシリーズ「ぶっちぎりスタートデッキ 導夢アルカ」 2027/01/22(金) 発売収録国家：ダークステイツ 希望小売価格：1,980円(税込) \"category booster\">ブースターパック 【VG-DZ-SS23】 スペシャルシリーズ「トリプルドライブブースター Dクライマックス」 2026/12/18(金) 発売収録国家：ドラゴンエンパイア、ダークステイツ、ブラントゲート、",
+      "postKeys": [
+        "official:vg:f7259789"
+      ],
+      "generatedTitle": "特别系列【VG-VL-SS01】 「突破起始卡组 導夢アルカ」",
+      "originalTitle": "構築済みデッキ 【VG-VL-SS01】 スペシャルシリーズ「ぶっちぎりスタートデッキ 導夢アルカ」",
+      "sourceTypes": [
+        "official"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:vg:b2d1ae4c",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2027-01-22",
+      "endDate": "2027-01-22",
+      "precision": "day",
+      "brand": "卡片战斗先导者",
+      "title": "特别系列【VG-VL-SS02】 「突破起始卡组 月導ヨル」",
+      "type": "构筑/预组",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2027/01/22",
+      "postCount": 1,
+      "sourceName": "官网巡查 vg",
+      "sourceUrl": "https://cf-vanguard.com/products/trial/vl-ss02/",
+      "sources": [
+        {
+          "type": "official",
+          "name": "官网巡查 vg",
+          "url": "https://cf-vanguard.com/products/trial/vl-ss02/"
+        }
+      ],
+      "officialSourceUrl": "https://cf-vanguard.com/products/",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "構築済みデッキ 【VG-VL-SS02】 スペシャルシリーズ「ぶっちぎりスタートデッキ 月導ヨル」 2027/01/22(金) 発売収録国家：ケテルサンクチュアリ 希望小売価格：1,980円(税込) nt/uploads/2026/12/08135427/main_vl_ss01.jpg\" /> 構築済みデッキ 【VG-VL-SS01】 スペシャルシリーズ「ぶっちぎりスタートデッキ 導夢アルカ」 2027/01/22(金) 発売収録国家",
+      "postKeys": [
+        "official:vg:4718ee68"
+      ],
+      "generatedTitle": "特别系列【VG-VL-SS02】 「突破起始卡组 月導ヨル」",
+      "originalTitle": "構築済みデッキ 【VG-VL-SS02】 スペシャルシリーズ「ぶっちぎりスタートデッキ 月導ヨル」",
+      "sourceTypes": [
+        "official"
       ],
       "titleIsManual": false
     },
@@ -67945,6 +68197,16 @@
         {
           "type": "news",
           "name": "b站高达简中",
+          "url": "https://www.bilibili.com/opus/1279756804465623044"
+        },
+        {
+          "type": "news",
+          "name": "b站高达简中",
+          "url": "https://www.bilibili.com/opus/1279749073571676180"
+        },
+        {
+          "type": "news",
+          "name": "b站高达简中",
           "url": "https://www.bilibili.com/opus/1279385719283908615"
         },
         {
@@ -68185,10 +68447,12 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "该卡牌将收录于2027/1/30(周六)发售的补充包“爆热神拳 Blazing Fist[GD07]”",
       "postKeys": [
+        "8787:1279756804465623044",
+        "8787:1279749073571676180",
         "8787:1279385719283908615",
         "8787:1279377988375281688",
         "8787:1279014634154622999",
@@ -68247,7 +68511,7 @@
       "people": "",
       "confidence": 99,
       "reason": "発売日 2027.1.30",
-      "postCount": 48,
+      "postCount": 50,
       "generatedTitle": "Blazing Fist [GD07]",
       "originalTitle": "补充包爆热神拳 Blazing Fist[GD07]",
       "sourceTypes": [
@@ -68267,6 +68531,11 @@
       "sourceName": "b站航海王简中 + 官网巡查 op",
       "sourceUrl": "https://www.onepiece-cardgame.com/products/eb06.html",
       "sources": [
+        {
+          "type": "news",
+          "name": "b站航海王简中",
+          "url": "https://www.bilibili.com/opus/1279687226025836545"
+        },
         {
           "type": "news",
           "name": "b站航海王简中",
@@ -68305,10 +68574,11 @@
       ],
       "backendPort": 8787,
       "status": "published",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "image": "",
       "excerpt": "#热点资讯##航海王卡牌对战##OPCG# 【收录卡牌介绍】 该卡牌将收录于2027年1月30日发售的特别补充包【EB-06】EAST BLUE",
       "postKeys": [
+        "8787:1279687226025836545",
         "8787:1279316140858802182",
         "8787:1278945055689670658",
         "8787:1277831800170741763",
@@ -68327,7 +68597,7 @@
       "people": "",
       "confidence": 99,
       "reason": "発売日 2027.01.30",
-      "postCount": 8,
+      "postCount": 9,
       "generatedTitle": "额外补充包 EAST BLUE【EB-06】",
       "sourceTypes": [
         "news",
@@ -68640,6 +68910,93 @@
       "generatedTitle": "Flowing Fists",
       "sourceTypes": [
         "news"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "sourceType": "news",
+      "id": "product:卡片战斗先导者:2027-02-05:2月5日发售商品卡套享乐当下伊鲁斯方程权正诺克斯",
+      "kind": "product",
+      "date": "2027-02-05",
+      "endDate": "2027-02-05",
+      "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
+      "brand": "卡片战斗先导者",
+      "sourceName": "微博：The一灭寂",
+      "sourceUrl": "https://weibo.com/2593756212/Rv1Q9zCCP",
+      "sources": [
+        {
+          "type": "news",
+          "name": "微博：The一灭寂",
+          "url": "https://weibo.com/2593756212/Rv1Q9zCCP"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "image": "",
+      "excerpt": "#热点资讯##VG##卡片战士先导者# 2月5日发售商品： 卡套 「享乐当下伊鲁斯」「方程权正诺克斯」「犬狼骑士卡尔拉伽」「导梦阿尔卡」「月导夜」「玉野朔」 胶制卡组收纳盒 「导梦阿尔卡&享乐当下伊鲁斯」「月导夜&方程权正诺克斯」「玉野朔&犬狼骑士卡尔拉伽」 对战桌垫 「享乐当下伊鲁斯」「方程权正诺克斯」「犬狼骑士卡尔拉伽」",
+      "postKeys": [
+        "8787:weibo-2593756212-Rv1Q9zCCP"
+      ],
+      "title": "2月5日发售商品： 卡套「享乐当下伊鲁斯」「方程权正诺克斯」",
+      "type": "商品套装",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2月5日",
+      "postCount": 1,
+      "generatedTitle": "2月5日发售商品： 卡套「享乐当下伊鲁斯」「方程权正诺克斯」",
+      "sourceTypes": [
+        "news"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "id": "official:vg:6bfa1066",
+      "kind": "product",
+      "sourceType": "official",
+      "date": "2027-02-05",
+      "endDate": "2027-02-05",
+      "precision": "day",
+      "brand": "卡片战斗先导者",
+      "title": "补充包【VG-VL-BT01】「魔導降臨」",
+      "type": "补充包",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "2027/02/05",
+      "postCount": 1,
+      "sourceName": "官网巡查 vg",
+      "sourceUrl": "https://cf-vanguard.com/products/booster/vl-bt01/",
+      "sources": [
+        {
+          "type": "official",
+          "name": "官网巡查 vg",
+          "url": "https://cf-vanguard.com/products/booster/vl-bt01/"
+        }
+      ],
+      "officialSourceUrl": "https://cf-vanguard.com/products/",
+      "backendPort": "",
+      "status": "official",
+      "publishedAt": "",
+      "image": "",
+      "excerpt": "ブースターパック 【VG-VL-BT01】 ブースターパック「魔導降臨(まどうこうりん)」 2027/02/05(金) 発売収録国家：ドラゴンエンパイア、ダークステイツ、ブラントゲート、ケテルサンクチュアリ、ストイケイア、リリカルモナステリオ 希望小売価格：1パック7枚入り 385円(税込) 1ボックス16パック入り 6,160円(税込) /uploads/2026/12/08135431/main_vl_ss02.jpg\" /> 構築",
+      "postKeys": [
+        "official:vg:5586860c"
+      ],
+      "generatedTitle": "补充包【VG-VL-BT01】「魔導降臨」",
+      "originalTitle": "ブースターパック 【VG-VL-BT01】 ブースターパック「魔導降臨(まどうこうりん)」",
+      "sourceTypes": [
+        "official"
       ],
       "titleIsManual": false
     },
@@ -69630,6 +69987,51 @@
       "generatedTitle": "遊☆戯☆王",
       "sourceTypes": [
         "official"
+      ],
+      "titleIsManual": false
+    },
+    {
+      "sourceType": "news",
+      "id": "product:鸣潮：对决:2027-03-03:补充包第二弹跨弹战术支援3/3",
+      "kind": "product",
+      "date": "2027-03-03",
+      "endDate": "2027-03-03",
+      "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
+      "brand": "鸣潮：对决",
+      "sourceName": "b站UCP对战卡牌",
+      "sourceUrl": "https://www.bilibili.com/opus/1279671764128890889",
+      "sources": [
+        {
+          "type": "news",
+          "name": "b站UCP对战卡牌",
+          "url": "https://www.bilibili.com/opus/1279671764128890889"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "published",
+      "publishedAt": "2026-12-09",
+      "image": "",
+      "excerpt": "#热点资讯##鸣潮：对决##鸣潮##UCP对战卡牌# 【补充包第二弹跨弹战术支援（3/3）】 在即将登场的四位共鸣者的卡牌效果正式揭晓前，补充包第二弹中特别收录的3张“跨弹战术支援”单卡将率先公布！ 今天为大家展示收录于补充包第二弹中「椿」专属★★★ 红色行动卡—— 【一日花】 更多《鸣潮：对决》官方资讯，将持续在@UCP对战卡牌公开。",
+      "postKeys": [
+        "8787:1279671764128890889"
+      ],
+      "title": "补充包 第二弹跨弹战术支援（3/3）",
+      "type": "补充包",
+      "city": "",
+      "address": "",
+      "fee": "",
+      "prize": "",
+      "people": "",
+      "confidence": 80,
+      "reason": "3/3",
+      "postCount": 1,
+      "generatedTitle": "补充包 第二弹跨弹战术支援（3/3）",
+      "originalTitle": "补充包第二弹跨弹战术支援（3/3）",
+      "sourceTypes": [
+        "news"
       ],
       "titleIsManual": false
     },
@@ -71108,8 +71510,8 @@
   ],
   "pagination": {
     "page": 1,
-    "pageSize": 1469,
-    "total": 1469,
+    "pageSize": 1477,
+    "total": 1477,
     "totalPages": 1
   }
 }

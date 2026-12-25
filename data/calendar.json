@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-25T04:26:12.634Z",
+  "generatedAt": "2026-12-25T06:36:44.646Z",
   "sourceStats": [
     {
       "name": "国内资讯后台",
       "port": 8787,
       "file": "D:\\jihuanshe-local-admin\\data\\posts.json",
-      "fileCount": 11289,
+      "fileCount": 11296,
       "apiCount": 0
     },
     {
       "name": "外网资讯后台",
       "port": 8877,
       "file": "D:\\foreign-news-backend\\data\\posts.json",
-      "fileCount": 15245,
+      "fileCount": 15542,
       "apiCount": 0
     },
     {
@@ -425,13 +425,13 @@
   "fromDiskCache": false,
   "staleDiskCache": false,
   "totals": {
-    "posts": 26594,
-    "all": 1528,
-    "product": 1299,
+    "posts": 26898,
+    "all": 1492,
+    "product": 1263,
     "event": 229,
-    "news": 543,
-    "official": 1066,
-    "filtered": 1528
+    "news": 508,
+    "official": 1065,
+    "filtered": 1492
   },
   "brands": [
     "宝可梦",
@@ -714,9 +714,9 @@
     },
     {
       "month": "2023-10",
-      "product": 10,
+      "product": 9,
       "event": 3,
-      "total": 13
+      "total": 12
     },
     {
       "month": "2023-11",
@@ -774,9 +774,9 @@
     },
     {
       "month": "2024-08",
-      "product": 19,
+      "product": 18,
       "event": 2,
-      "total": 21
+      "total": 20
     },
     {
       "month": "2024-09",
@@ -918,69 +918,63 @@
     },
     {
       "month": "2026-08",
-      "product": 36,
+      "product": 33,
       "event": 18,
-      "total": 54
+      "total": 51
     },
     {
       "month": "2026-09",
-      "product": 48,
+      "product": 44,
       "event": 11,
-      "total": 59
+      "total": 55
     },
     {
       "month": "2026-10",
-      "product": 52,
+      "product": 49,
       "event": 14,
-      "total": 66
+      "total": 63
     },
     {
       "month": "2026-11",
-      "product": 74,
+      "product": 67,
       "event": 26,
-      "total": 100
+      "total": 93
     },
     {
       "month": "2026-12",
-      "product": 68,
+      "product": 63,
       "event": 20,
-      "total": 88
+      "total": 83
     },
     {
       "month": "2027-01",
-      "product": 57,
+      "product": 53,
       "event": 4,
-      "total": 61
+      "total": 57
     },
     {
       "month": "2027-02",
-      "product": 27,
+      "product": 26,
       "event": 1,
-      "total": 28
+      "total": 27
     },
     {
       "month": "2027-03",
-      "product": 17,
+      "product": 16,
       "event": 0,
-      "total": 17
+      "total": 16
     },
     {
       "month": "2027-04",
-      "product": 11,
+      "product": 9,
       "event": 0,
-      "total": 11
+      "total": 9
     },
     {
       "month": "2027-05",
-      "product": 10,
+      "product": 7,
       "event": 0,
-      "total": 10
-    },
-    {
-      "month": "2027-06",
-      "product": 1,
-      "event": 0,
-      "total": 1
+      "total": 7
     },
     {
       "month": "2027-07",
@@ -15494,50 +15488,6 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "news",
-      "id": "product:宝可梦:2023-10-28:礼盒将在宝可梦卡牌官方旗舰店开启预售",
-      "kind": "product",
-      "date": "2023-10-28",
-      "endDate": "2023-10-28",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "宝可梦简中官网商品",
-      "sourceUrl": "https://www.pokemon.cn/tcg/product/16087.html",
-      "sources": [
-        {
-          "type": "news",
-          "name": "宝可梦简中官网商品",
-          "url": "https://www.pokemon.cn/tcg/product/16087.html"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2023-10-15",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦# 还记得去年的10月28日吗？在这一天，宝可梦卡牌简中版“横空出世”和大家见面了。在这一年多的时间里，从“太阳&月亮”系列第一弹补充包的公开，到包括“莉莉艾的声援专属礼盒”在内等各式礼盒的推出，再到各式官方赛事的开展……一路走来的点点滴滴现在仍历历在目。在这里我们向训练家们致以最真挚的感谢，宝可梦卡牌简中之路感谢您的相伴！ 在即将到来的2023年10月28日，我们将迎来宝可梦卡牌简中版一周年，我们也非常高兴地告诉训",
-      "postKeys": [
-        "8787:pokemon-cn-16087"
-      ],
-      "title": "礼盒”将在宝可梦卡牌官方旗舰店开启预售",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2023年10月28日",
-      "postCount": 1,
-      "generatedTitle": "礼盒”将在宝可梦卡牌官方旗舰店开启预售",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
       "id": "official:vg:cn:240b9d46",
       "kind": "product",
       "sourceType": "official",
@@ -23520,49 +23470,6 @@
       ],
       "generatedTitle": "数码宝贝卡牌 リミテッド卡包 トリッドヴァイス【LM-04】",
       "originalTitle": "デジモンカードゲーム リミテッドカードパック トリッドヴァイス【LM-04】",
-      "sourceTypes": [
-        "official"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "id": "official:ua:14cde240",
-      "kind": "product",
-      "sourceType": "official",
-      "date": "2024-08-31",
-      "endDate": "2024-08-31",
-      "precision": "month",
-      "brand": "UA",
-      "title": "补充包 超超超超超喜欢你的100个女朋友【UA26BT】",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "発売日 2024年8月",
-      "postCount": 1,
-      "sourceName": "官网巡查 ua",
-      "sourceUrl": "https://www.unionarena-tcg.com/jp/products/boosters/rly-1.php",
-      "sources": [
-        {
-          "type": "official",
-          "name": "官网巡查 ua",
-          "url": "https://www.unionarena-tcg.com/jp/products/boosters/rly-1.php"
-        }
-      ],
-      "officialSourceUrl": "https://www.unionarena-tcg.com/jp/products/",
-      "backendPort": "",
-      "status": "official",
-      "publishedAt": "",
-      "image": "",
-      "excerpt": "UNION ARENA ブースターパック 君のことが大大大大大好きな100人の彼女【UA26BT】 − 商品情報｜ユニオンアリーナ｜UNION ARENA ユニオンアリーナ ユニオンアリーナ｜UNION ARENA メニュー ユニオンアリーナ｜UNION ARENA 閉じる はじめての方へ ルール Q&A 商品情報 ギャラリー ニュース イベント カードリスト おすすめデッキ おすすめデッキ タイトル別おすすめデッキ 大会入賞デッキ 取",
-      "postKeys": [
-        "official:ua:5c6e308a"
-      ],
-      "generatedTitle": "补充包 超超超超超喜欢你的100个女朋友【UA26BT】",
-      "originalTitle": "ブースターパック 君のことが大大大大大好きな100人の彼女【UA26BT】",
       "sourceTypes": [
         "official"
       ],
@@ -36422,7 +36329,7 @@
       "postKeys": [
         "8787:1136919936104398881"
       ],
-      "title": "补充包【电击文库】 上市特典活动公布",
+      "title": "补充包【电击文库】",
       "type": "补充包",
       "city": "",
       "address": "",
@@ -36432,7 +36339,7 @@
       "confidence": 99,
       "reason": "2025年11月28日",
       "postCount": 1,
-      "generatedTitle": "补充包【电击文库】 上市特典活动公布",
+      "generatedTitle": "补充包【电击文库】",
       "originalTitle": "补充包 【电击文库】 上市特典活动公布",
       "sourceTypes": [
         "news"
@@ -47586,51 +47493,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-08-11:补充包来啦，主打女性角色主题，并将于",
-      "kind": "product",
-      "date": "2026-08-11",
-      "endDate": "2026-08-11",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6a7bf40500000000250175af",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6a7bf40500000000250175af"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-08-12",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】8月11日资讯：日版30周年御三家挂盒曝光！海贼王EB05正式公布发售时间 [一R]1.Pokeca指数图（PSA10） 日期：2026/08/11，指数：150,023日元较前一日变动：+250日元（+0.17%） [二R]2.宝可梦30周年御三家挂盒设计曝光，包含3张特典卡+2包30周年补充包，售价1,200日元，价格比较亲民，并且卡品应该会好些，更适合凑27连号。 [",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6a7bf40500000000250175af"
-      ],
-      "title": "补充包 来啦，主打女性角色主题，并将于",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2026/08/11",
-      "postCount": 1,
-      "generatedTitle": "补充包 来啦，主打女性角色主题，并将于",
-      "originalTitle": "补充包来啦，主打女性角色主题，并将于",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:影之诗:2026-08-11:补充包新约都市透京今日发售",
       "kind": "product",
       "date": "2026-08-11",
@@ -47762,50 +47624,6 @@
       ],
       "generatedTitle": "【天津站】《影之诗：进化对决》城市赛",
       "originalTitle": "【天津站】《影之诗：进化对决》城市赛8月赛事再燃！",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-08-15:礼盒，内含7张特典卡，目前已曝光安琪、宝嘉康蒂、木须龙、朱迪、超能先生6张经典角色卡牌，横跨星际宝贝疯狂动物城超人总动员等知名ip，除此之外，还有1张保密卡。金牌觉得保",
-      "kind": "product",
-      "date": "2026-08-15",
-      "endDate": "2026-08-15",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6a76e18900000000080138bd",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6a76e18900000000080138bd"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-08-08",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##卡牌##ptcg# 【金牌卡报】8月7日资讯：一张9分繁中冷门卡也能卖2万？洛卡纳再发新礼盒！ [一R]1.Pokeca指数图（PSA10） 日期：2026/08/07，指数：149,664日元较前一日变动：+205日元（+0.14%） [二R]2.夏日伊布3连号以440万日元成交，作为PTCG千限特典最后的绝唱，这套伊布终于迎来了涨幅，虽然相比巅峰期有点差距，但是该成交价还是能让持卡卡友为之一振。相比国内，该价",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6a76e18900000000080138bd"
-      ],
-      "title": "礼盒，内含7张特典卡，目前已曝光安琪、宝嘉康蒂、木须龙、朱迪、超能先生6张经典角色卡牌，横跨《星际宝贝》《疯狂动物城》《超人总动员》等知名IP，除此之外，还有1张保密卡。金牌觉得保",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "8月15日",
-      "postCount": 1,
-      "generatedTitle": "礼盒，内含7张特典卡，目前已曝光安琪、宝嘉康蒂、木须龙、朱迪、超能先生6张经典角色卡牌，横跨《星际宝贝》《疯狂动物城》《超人总动员》等知名IP，除此之外，还有1张保密卡。金牌觉得保",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -48309,51 +48127,6 @@
         "audit-event-canyon-shanghai-qualifier-20260823"
       ],
       "generatedTitle": "峡谷争锋2026国冠资格赛·上海大奖赛特别场",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-08-24:硬币会比较热门，卡友们可以找代购朋友购买喜欢的产品。不过，根据往年经验来看，p卡包在开盘时最贵，后续很可能会降价，因此，想买p卡包的卡友可以观望一下",
-      "kind": "product",
-      "date": "2026-08-24",
-      "endDate": "2026-08-24",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6a8d1ebd000000000f0296f7",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6a8d1ebd000000000f0296f7"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-08-25",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】8月24日资讯：海外卡店宣布拒收简中独占皮？β拉克丝假卡泛滥！ [一R]1.Pokeca指数图（PSA10） 日期：2026/08/24，指数：146,437日元较前一日变动：-228日元（-0.16%） [二R]2.高达β盒妹卡拉克丝P10以5,600美元（约合3.7万人民币）成交！与此同时，煤炉开始流通拉克丝的假卡，卡友们需要警惕！在宝可梦和海贼都回调的当下，高达却有着",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6a8d1ebd000000000f0296f7"
-      ],
-      "title": "硬币会比较热门，卡友们可以找代购朋友购买喜欢的产品。不过，根据往年经验来看，p卡包 在开盘时最贵，后续很可能会降价，因此，想买P卡包 的卡友可以观望一下",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "8月24日",
-      "postCount": 1,
-      "generatedTitle": "硬币会比较热门，卡友们可以找代购朋友购买喜欢的产品。不过，根据往年经验来看，p卡包 在开盘时最贵，后续很可能会降价，因此，想买P卡包 的卡友可以观望一下",
-      "originalTitle": "硬币会比较热门，卡友们可以找代购朋友购买喜欢的产品。不过，根据往年经验来看，p卡包在开盘时最贵，后续很可能会降价，因此，想买P卡包的卡友可以观望一下",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -49921,50 +49694,6 @@
       "reason": "商品修正",
       "postCount": 18,
       "generatedTitle": "实战精选",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-09-09:世界唯一",
-      "kind": "product",
-      "date": "2026-09-09",
-      "endDate": "2026-09-09",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6aa2091b000000002600950a",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6aa2091b000000002600950a"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-09-10",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】9月9日资讯：PTCG究极错版卖天价！塞尔达再出TCG！ [一R]1.Pokeca指数图（PSA10） 日期：2026/09/09，指数：131,176日元较前一日变动：-850日元（-0.64%） 海贼王卡牌市场指数图（PSA10） 日期：2026/09/09，指数：121,915日元较前一日变动：-890日元（-0.72%） [二R]2.宝可梦简中30周年礼盒开放抽选，根据目前",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6aa2091b000000002600950a"
-      ],
-      "title": "世界唯一",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "9月9日",
-      "postCount": 1,
-      "generatedTitle": "世界唯一",
       "sourceTypes": [
         "news"
       ],
@@ -51663,50 +51392,6 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-09-17:[三r]3.宝可梦30周年系列多款出厂错版卡案例已整理汇总",
-      "kind": "product",
-      "date": "2026-09-17",
-      "endDate": "2026-09-17",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6aacc6c700000000280365a8",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6aacc6c700000000280365a8"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-09-18",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##ptcg##卡牌# 【金牌卡报】9月17日资讯：宝可梦30周年发售第二天惊现重封？洛奇亚开始上涨？ [一R]1.Pokeca指数图（PSA10） 日期：2026/09/17，指数：115,636日元较前一日变动：-2,136日元（-1.81%） 海贼王卡牌市场指数图（PSA10） 日期：2026/09/17，指数：107,347日元较前一日变动：-1,283日元（-1.18%） [二R]2.美版宝可梦30周年御三",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6aacc6c700000000280365a8"
-      ],
-      "title": "[三R]3.宝可梦30周年系列多款出厂错版卡案例已整理汇总",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "9月17日",
-      "postCount": 1,
-      "generatedTitle": "[三R]3.宝可梦30周年系列多款出厂错版卡案例已整理汇总",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
       "id": "official:vg:44bd02bb",
       "kind": "product",
       "sourceType": "official",
@@ -51923,50 +51608,6 @@
       ],
       "generatedTitle": "《航海王卡牌对战》“ Championship26-27 Season2 秋季3on3” 广州站",
       "originalTitle": "《航海王卡牌对战》“ Championship26-27 Season2 秋季3on3” 广州站启动！",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-09-25:礼盒第二弹公布",
-      "kind": "product",
-      "date": "2026-09-25",
-      "endDate": "2026-09-25",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6a925d420000000025026273",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6a925d420000000025026273"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-08-29",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】8月28日资讯：700万人民币的裂空坐成交？游戏王再整新花活 [一R]1.Pokeca指数图（PSA10） 日期：2026/08/28，指数：143,097日元较前一日变动：-453日元（-0.32%） [二R]2.游戏王高桥和希原画展将于12月12日开展，值得注意的是，购买“附赠周边”的门票可以获得三幻神卡牌。这张卡牌并非传统意义上的游戏王卡，有点类似PTCG的古代梦幻，",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6a925d420000000025026273"
-      ],
-      "title": "礼盒第二弹公布",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "9月25日",
-      "postCount": 1,
-      "generatedTitle": "礼盒第二弹公布",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -52706,50 +52347,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-09-30:宝可梦粉丝第100号",
-      "kind": "product",
-      "date": "2026-09-30",
-      "endDate": "2026-09-30",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6aa7a9bd00000000270178a2",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6aa7a9bd00000000270178a2"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-09-14",
-      "image": "",
-      "excerpt": "#热点资讯##高达##金牌卡讯##ptcg# 【金牌卡报】9月13日资讯：杂志皮卡丘曝光！PSA1分星卡开放买取！ [一R]1.Pokeca指数图（PSA10） 日期：2026/09/13，指数：123,859日元较前一日变动：-2,504日元（-1.98%） 海贼王卡牌市场指数图（PSA10） 日期：2026/09/13，指数：114,948日元较前一日变动：-3,172日元（-2.69%） [二R]2.《宝可梦粉丝第100号》杂志预",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6aa7a9bd00000000270178a2"
-      ],
-      "title": "宝可梦粉丝第100号",
-      "type": "构筑/预组",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2026年9月30日",
-      "postCount": 1,
-      "generatedTitle": "宝可梦粉丝第100号",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:游戏王:2026-09-30:数字娱乐事业部",
       "kind": "product",
       "date": "2026-09-30",
@@ -52831,50 +52428,6 @@
       "reason": "9月发售",
       "postCount": 1,
       "generatedTitle": "诅咒师最早出现在",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:航海王:2026-10-01:礼盒公布，并宣布将于10月2日开放预约，本次礼盒主角是高达dx，整体是蓝紫色调。盒子收藏价值一般，但如果能原价买到，就值得收一盒，目前高达市场虽然小众，但是利润率甚至高于海贼和龙珠",
-      "kind": "product",
-      "date": "2026-10-01",
-      "endDate": "2026-10-01",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "航海王",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6abf942f0000000014031a54",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6abf942f0000000014031a54"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-02",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】10月1日资讯：Goldin即将揭露做价骗局！拼图咚卡再出新 [一R]1.Pokeca指数图（PSA10） 日期：2026/10/01，指数：103,655日元较前一日变动：+850日元（+0.83%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/01，指数：102,507日元较前一日变动：+2,867日元（+2.88%） [二R]2.BGS黑10韩国鲤鱼王以",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6abf942f0000000014031a54"
-      ],
-      "title": "礼盒公布，并宣布将于10月2日开放预约，本次礼盒主角是高达dx，整体是蓝紫色调。盒子收藏价值一般，但如果能原价买到，就值得收一盒，目前高达市场虽然小众，但是利润率甚至高于海贼和龙珠",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "10月1日",
-      "postCount": 1,
-      "generatedTitle": "礼盒公布，并宣布将于10月2日开放预约，本次礼盒主角是高达dx，整体是蓝紫色调。盒子收藏价值一般，但如果能原价买到，就值得收一盒，目前高达市场虽然小众，但是利润率甚至高于海贼和龙珠",
       "sourceTypes": [
         "news"
       ],
@@ -53853,50 +53406,6 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-10-16:收藏卡册",
-      "kind": "product",
-      "date": "2026-10-16",
-      "endDate": "2026-10-16",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac9c3230000000002028370",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6ac9c3230000000002028370"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-10",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】10月9日资讯：宝可梦30周年今日再贩！CGC准备入驻日本二级市场？ [一R]1.Pokeca指数图（PSA10） 日期：2026/10/09，指数：125,021日元较前一日变动：+9,778日元（+8.48%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/09，指数：114,361日元较前一日变动：+426日元（+0.37%） [二R]2.10月10日，宝可梦30",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6ac9c3230000000002028370"
-      ],
-      "title": "收藏卡册",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "10月16日",
-      "postCount": 1,
-      "generatedTitle": "收藏卡册",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
       "sourceType": "mixed",
       "id": "product:宝可梦:2026-10-16:嗨皮组合训练家的宝可梦",
       "kind": "product",
@@ -54630,50 +54139,6 @@
         "news"
       ],
       "generatedTitle": "正面对决第一赛季城市挑战赛第八期即将开赛",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-10-19:10月19日资讯鞋店紧急下架30周年御三家！",
-      "kind": "product",
-      "date": "2026-10-19",
-      "endDate": "2026-10-19",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6ad6d8330000000028022f39",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6ad6d8330000000028022f39"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-20",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】10月19日资讯：鞋店紧急下架30周年御三家系列！RGB呈现回弹趋势 [一R]1.Pokeca指数图（PSA10） 日期：2026/10/19，指数：129,251日元较前一日变动：-1,200日元（-0.92%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/19，指数：106,715日元较前一日变动：-303日元（-0.28%） [二R]2.SNKRDUNK发布重要",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6ad6d8330000000028022f39"
-      ],
-      "title": "10月19日资讯：鞋店紧急下架30周年御三家！",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "2026/10/19",
-      "postCount": 1,
-      "generatedTitle": "10月19日资讯：鞋店紧急下架30周年御三家！",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -58101,50 +57566,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-11-03:[三r]3.",
-      "kind": "product",
-      "date": "2026-11-03",
-      "endDate": "2026-11-03",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6aeaaa680000000003006311",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6aeaaa680000000003006311"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-04",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】11月3日资讯：RGB即将突破10万美元！宝可梦即将联名NEW ERA！ [一R]1.Pokeca指数图（PSA10） 日期：2026/11/03，指数：125,465日元较前一日变动：-1,426日元（-1.12%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/03，指数：99,889日元较前一日变动：-324日元（-0.32%） [二R]2.首张BGS黑1",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6aeaaa680000000003006311"
-      ],
-      "title": "[三R]3.",
-      "type": "商品",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "11月3日",
-      "postCount": 1,
-      "generatedTitle": "[三R]3.",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:宝可梦:2026-11-03:水波相伴",
       "kind": "product",
       "date": "2026-11-03",
@@ -59581,94 +59002,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-11-11:11月11日资讯卖家送拍假卡被平台查出！",
-      "kind": "product",
-      "date": "2026-11-11",
-      "endDate": "2026-11-11",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6af5315a000000002a011f7f",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6af5315a000000002a011f7f"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-12",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】11月11日资讯：卖家送拍假卡被平台查出！火影中古卡包高价买取 [一R]1.Pokeca指数图（PSA10） 日期：2026/11/11，指数：125,446日元较前一日变动：-1,188日元（-0.94%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/11，指数：97,130日元较前一日变动：+2,924日元（+3.10%） [二R]2.近日，出包王女娜美整",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6af5315a000000002a011f7f"
-      ],
-      "title": "11月11日资讯：卖家送拍假卡被平台查出！",
-      "type": "商品",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "2026/11/11",
-      "postCount": 1,
-      "generatedTitle": "11月11日资讯：卖家送拍假卡被平台查出！",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-11-13:poké",
-      "kind": "product",
-      "date": "2026-11-13",
-      "endDate": "2026-11-13",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6af7e05e0000000022038136",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6af7e05e0000000022038136"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-14",
-      "image": "",
-      "excerpt": "#热点资讯##数码宝贝##金牌卡讯##卡牌# 【金牌卡报】11月13日资讯：BGS黑标也中枪？二级市场公开售卖假卡物料 [一R]1.Pokeca指数图（PSA10） 日期：2026/11/13，指数：125,449日元较前一日变动：-773日元（-0.61%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/13，指数：96,405日元较前一日变动：-395日元（-0.41%） [二R]2.近期，RGB梦幻PSA10呈现回调趋",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6af7e05e0000000022038136"
-      ],
-      "title": "Poké",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "11月13日",
-      "postCount": 1,
-      "generatedTitle": "Poké",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:宝可梦:2026-11-13:megaferaligatrex",
       "kind": "product",
       "date": "2026-11-13",
@@ -60304,50 +59637,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-11-16:礼盒开售！爱因斯坦卡牌发售百年后迎来巅峰",
-      "kind": "product",
-      "date": "2026-11-16",
-      "endDate": "2026-11-16",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6afbd826000000001802fb79",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6afbd826000000001802fb79"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-17",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】11月16日资讯：英雄联盟全球总决赛礼盒开售！爱因斯坦卡牌发售百年后迎来巅峰 [一R]1.Pokeca指数图（PSA10） 日期：2026/11/16，指数：127,105日元较前一日变动：-334日元（-0.26%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/16，指数：94,544日元较前一日变动：-1,267日元（-1.32%） [二R]2.英雄联盟官",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6afbd826000000001802fb79"
-      ],
-      "title": "礼盒开售！爱因斯坦卡牌发售百年后迎来巅峰",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "11月16日",
-      "postCount": 1,
-      "generatedTitle": "礼盒开售！爱因斯坦卡牌发售百年后迎来巅峰",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:数码宝贝:2026-11-16:pb-28",
       "kind": "product",
       "date": "2026-11-16",
@@ -60480,50 +59769,6 @@
         "official"
       ],
       "language": "简中",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-11-20:[四r]4.10月2日",
-      "kind": "product",
-      "date": "2026-11-20",
-      "endDate": "2026-11-20",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac0b0000000000015006745",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6ac0b0000000000015006745"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-03",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】10月2日资讯：迪士尼百限编号卡来袭！宝可梦情节人限定曝光？ [一R]1.Pokeca指数图（PSA10） 日期：2026/10/02，指数：103,530日元较前一日变动：-125日元（-0.12%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/02，指数：103,733日元较前一日变动：+1,226日元（+1.20%） [二R]2.迪士尼奇妙百年特展于今年",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6ac0b0000000000015006745"
-      ],
-      "title": "[四R]4.10月2日",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "11月20日",
-      "postCount": 1,
-      "generatedTitle": "[四R]4.10月2日",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -62723,57 +61968,13 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-11-29:[五r]5.宝可梦动画迎来史上最长放送休止期！现行宝可梦地平线篇章将于",
-      "kind": "product",
-      "date": "2026-11-29",
-      "endDate": "2026-11-29",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0cef9e000000002a026493",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b0cef9e000000002a026493"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-30",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##ptcg# 【金牌卡报】11月29日资讯：邓紫棋也入坑TCG了？星巴克联名宝可梦卡开售！ [一R]1.Pokeca指数图（PSA10） 日期：2026/11/29，指数：117,872日元较前一日变动：-2,079日元（-1.73%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/29，指数：85,150日元较前一日变动：-1,446日元（-1.67%） [二R]2.星巴克联名宝可梦光栅卡",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b0cef9e000000002a026493"
-      ],
-      "title": "[五R]5.宝可梦动画迎来史上最长放送休止期！现行《宝可梦地平线》篇章将于",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "11月29日",
-      "postCount": 1,
-      "generatedTitle": "[五R]5.宝可梦动画迎来史上最长放送休止期！现行《宝可梦地平线》篇章将于",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "event:携战之境:2026-11-30:multiplemtgproplayersdisqualifiedforcheatingallegationsat692-playerevent",
+      "id": "event:万智牌:2026-11-30:multiplemtgproplayersdisqualifiedforcheatingallegationsat692-playerevent",
       "kind": "event",
       "date": "2026-11-30",
       "endDate": "2026-11-30",
       "time": "",
       "precision": "day",
-      "brand": "携战之境",
+      "brand": "万智牌",
       "title": "Multiple MTG “Pro” Players Disqualified for Cheating Allegations at 692-Player Event",
       "type": "锦标赛",
       "city": "",
@@ -62987,51 +62188,6 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "news",
-      "id": "product:一决三国:2026-11-30:补充包筹谋11月发售",
-      "kind": "product",
-      "date": "2026-11-30",
-      "endDate": "2026-11-30",
-      "precision": "month",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "一决三国",
-      "sourceName": "正面对决集换式卡牌",
-      "sourceUrl": "https://www.bilibili.com/opus/1247773901046415382",
-      "sources": [
-        {
-          "type": "news",
-          "name": "正面对决集换式卡牌",
-          "url": "https://www.bilibili.com/opus/1247773901046415382"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-09-14",
-      "image": "",
-      "excerpt": "#热点资讯##三国杀正面对决##正面对决tcg# 全新系列丨正面对决第二弹补充包「筹谋」 11月发售各位主公，正面对决第二弹补充包将于11月正式发售！本弹以「筹谋」为主题，将带来更多新机制与全新卡牌。 善战者，以正合，以奇胜。筹谋之道，不独争一时胜负，更在张弛有度、暗藏后手。以险奇破局，以智谋取胜，方寸之间，皆见高下更多第二弹产品情报、新卡预览及预约活动将陆续揭晓，敬请关注正面对决官方社媒及「正面对决大本营」官方微信小程序。 愿各位主公",
-      "postKeys": [
-        "8787:1247773901046415382"
-      ],
-      "title": "正面对决补充包 筹谋",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "11月发售",
-      "postCount": 1,
-      "generatedTitle": "正面对决补充包 筹谋",
-      "originalTitle": "补充包「筹谋」 11月发售",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
       "id": "official:ygo:21fe5fac",
       "kind": "product",
       "sourceType": "official",
@@ -63205,7 +62361,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:携战之境:2026-12-03:超越宇宙",
+      "id": "product:万智牌:2026-12-03:超越宇宙",
       "kind": "product",
       "date": "2026-12-03",
       "endDate": "2026-12-03",
@@ -63213,7 +62369,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "携战之境",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/mtg-2027-release-schedule",
       "sources": [
@@ -63338,50 +62494,6 @@
       "reason": "2026年12月4日",
       "postCount": 2,
       "generatedTitle": "各位宝可梦训练家",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-12-04:[四r]4.宝可梦简中",
-      "kind": "product",
-      "date": "2026-12-04",
-      "endDate": "2026-12-04",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b010ea6000000001f015057",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b010ea6000000001f015057"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-21",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】11月20日资讯：走后门or员工失误？1996杂志皮惊现PSA10分！ [一R]1.Pokeca指数图（PSA10） 日期：2026/11/20，指数：125,609日元较前一日变动：-268日元（-0.21%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/20，指数：92,892日元较前一日变动：-758日元（-0.81%） [二R]2.1996杂志皮卡丘惊现PSA",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b010ea6000000001f015057"
-      ],
-      "title": "[四R]4.宝可梦简中",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "12月4日",
-      "postCount": 1,
-      "generatedTitle": "[四R]4.宝可梦简中",
       "sourceTypes": [
         "news"
       ],
@@ -64311,6 +63423,16 @@
         {
           "type": "news",
           "name": "影之诗进化对决",
+          "url": "https://www.bilibili.com/opus/1258245956863787013"
+        },
+        {
+          "type": "news",
+          "name": "影之诗进化对决",
+          "url": "https://www.bilibili.com/opus/1241544050983567378"
+        },
+        {
+          "type": "news",
+          "name": "影之诗进化对决",
           "url": "https://www.bilibili.com/opus/1279025859027533824"
         }
       ],
@@ -64333,6 +63455,8 @@
         "8787:1274586093382008840",
         "8787:1274215008198197272",
         "8787:1273843923030114306",
+        "8787:1258245956863787013",
+        "8787:1241544050983567378",
         "8787:1279025859027533824"
       ],
       "title": "补充包「学院大乱斗」",
@@ -64344,7 +63468,7 @@
       "people": "",
       "confidence": 99,
       "reason": "2026年12月11日",
-      "postCount": 14,
+      "postCount": 16,
       "generatedTitle": "补充包「学院大乱斗」",
       "sourceTypes": [
         "news"
@@ -64569,51 +63693,6 @@
       "reason": "2026年12月11日",
       "postCount": 1,
       "generatedTitle": "补充包「BanG Dream!【梦限大MewType】」",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:WS黑白双翼:2026-12-11:补充包发售活动详情链接https//www.bilibili.com/opus/1268663161638092807?spm_id_from=333.",
-      "kind": "product",
-      "date": "2026-12-11",
-      "endDate": "2026-12-11",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "WS黑白双翼",
-      "sourceName": "Bushiroad信息广播站",
-      "sourceUrl": "https://www.bilibili.com/opus/1270131782801424423",
-      "sources": [
-        {
-          "type": "news",
-          "name": "Bushiroad信息广播站",
-          "url": "https://www.bilibili.com/opus/1270131782801424423"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-13",
-      "image": "",
-      "excerpt": "#热点资讯##WS黑白双翼# 【内有抽奖】黑白双翼简体中文版「BanG Dream! [梦限大MewType]」 专题页开启！！！ 补充包发售活动详情链接：https://www.bilibili.com/opus/1268663161638092807?spm_id_from=333.1387.0.0 *上市打卡活动的参与店铺名单请前往专题页查看 *以上专题页不同的活动内容可能在活动期内分批陆续上线以专题页实际上线情况为准~ 在评论区",
-      "postKeys": [
-        "8787:1270131782801424423"
-      ],
-      "title": "补充包 发售活动详情链接：https://www.bilibili.com/opus/1268663161638092807?spm_id_from=333.",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "12月11日 ",
-      "postCount": 1,
-      "generatedTitle": "补充包 发售活动详情链接：https://www.bilibili.com/opus/1268663161638092807?spm_id_from=333.",
-      "originalTitle": "补充包发售活动详情链接：https://www.bilibili.com/opus/1268663161638092807?spm_id_from=333.",
       "sourceTypes": [
         "news"
       ],
@@ -64925,50 +64004,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2026-12-15:[六r]6.迪士尼奇妙百年特展第二弹将于12月15日开放售票，此次整体形式和第一弹相同，2,000张普卡+100张编号。目前二级市场预售价是400-500人民币，第一弹编号10分的",
-      "kind": "product",
-      "date": "2026-12-15",
-      "endDate": "2026-12-15",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b20d8c0000000000a03f233",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b20d8c0000000000a03f233"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-15",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】12月14日资讯：专骗外行人！海星星成为炒作目标？ [一R]1.Pokeca指数图（PSA10） 日期：2026/12/14，指数：111,715日元较前一日变动：-278日元（-0.25%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/14，指数：85,355日元较前一日变动：-579日元（-0.67%） [二R]2.今日辟谣！有网友爆料RGB喷火龙，金牌很负责任地",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b20d8c0000000000a03f233"
-      ],
-      "title": "[六R]6.迪士尼奇妙百年特展第二弹将于12月15日开放售票，此次整体形式和第一弹相同，2,000张普卡+100张编号。目前二级市场预售价是400-500人民币，第一弹编号10分的",
-      "type": "抽选销售",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "12月15日",
-      "postCount": 1,
-      "generatedTitle": "[六R]6.迪士尼奇妙百年特展第二弹将于12月15日开放售票，此次整体形式和第一弹相同，2,000张普卡+100张编号。目前二级市场预售价是400-500人民币，第一弹编号10分的",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:宝可梦:2026-12-18:征服者的咆哮",
       "kind": "product",
       "date": "2026-12-18",
@@ -64996,7 +64031,7 @@
         "8877:64985cf5c2864a62"
       ],
       "title": "征服者的咆哮",
-      "type": "商品",
+      "type": "商品套装",
       "city": "",
       "address": "",
       "fee": "",
@@ -66244,51 +65279,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:WS黑白双翼:2026-12-20:补充包发售活动公开",
-      "kind": "product",
-      "date": "2026-12-20",
-      "endDate": "2026-12-20",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "WS黑白双翼",
-      "sourceName": "Bushiroad信息广播站",
-      "sourceUrl": "https://www.bilibili.com/opus/1268663161638092807",
-      "sources": [
-        {
-          "type": "news",
-          "name": "Bushiroad信息广播站",
-          "url": "https://www.bilibili.com/opus/1268663161638092807"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-11-09",
-      "image": "",
-      "excerpt": "#热点资讯##WS黑白双翼# 黑白双翼简体中文版「BanG Dream![梦限大MewType]」补充包发售活动公开! 活动时间:2026年11月21日-2026年12月20日更多活动详情（P1）与发售活动参与门店列表(P2)请查看下方图片 *各奖品数量有限，先到先得，",
-      "postKeys": [
-        "8787:1268663161638092807"
-      ],
-      "title": "补充包 发售活动公开",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "12月20日",
-      "postCount": 1,
-      "generatedTitle": "补充包 发售活动公开",
-      "originalTitle": "补充包发售活动公开",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "event:一决三国:2026-12-21:正面对决第二赛季城市挑战赛第四期即将开赛",
       "kind": "event",
       "date": "2026-12-21",
@@ -66523,7 +65513,7 @@
         }
       ],
       "backendPort": 8787,
-      "status": "draft",
+      "status": "published",
       "publishedAt": "2026-12-25",
       "image": "",
       "excerpt": "#热点资讯##卡片战斗先导者# 2026年12月25日发售的卡片战斗先导者简体中文版最新补充包DZ-BT16「命运星战」收录的—— 「MyGO!!!!! 高松灯」(EXS） 「MyGO!!!!! 千早爱音」(EXS） 「MyGO!!!!! 要乐奈」(EXS） 「MyGO!!!!! 长崎爽世」(EXS） 「MyGO!!!!! 椎名立希」(EXS） 「Ave Mujica Doloris」(EXS） 「Ave Mujica Mortis」(",
@@ -66818,6 +65808,56 @@
     },
     {
       "sourceType": "news",
+      "id": "product:WS黑白双翼:2026-12-25:剧场版Fate/stay night[Heaven's Feel]",
+      "kind": "product",
+      "date": "2026-12-25",
+      "endDate": "2026-12-25",
+      "precision": "day",
+      "displayDate": "",
+      "reservationFrom": "",
+      "reservationTo": "",
+      "brand": "WS黑白双翼",
+      "sourceName": "b站Bushiroad_TCG",
+      "sourceUrl": "https://www.bilibili.com/opus/1280447269875744785",
+      "sources": [
+        {
+          "type": "news",
+          "name": "b站Bushiroad_TCG",
+          "url": "https://www.bilibili.com/opus/1280447269875744785"
+        },
+        {
+          "type": "news",
+          "name": "Bushiroad_TCG 收录卡动态",
+          "url": "https://www.bilibili.com/opus/1285232887768023040"
+        }
+      ],
+      "backendPort": 8787,
+      "status": "failed",
+      "publishedAt": "2026-12-11",
+      "image": "",
+      "excerpt": "#热点资讯##WS黑白双翼# 2026/12/25（周五）发售黑白双翼简中补充包 Fate/stay night [Heaven's Feel] 【Title区分：Fate / 作品编号：FS】 【规格】 1包----------8张 1盒----------10包 1箱----------12盒收录卡片：140种＋平行闪卡：160种（预定） 收录卡片稀有度： 平行闪卡 ZHS (Zenith Hyper Special) 3种 SSP",
+      "postKeys": [
+        "8787:1280447269875744785",
+        "manual-product-ws-fate-heavens-feel-2026-12-25"
+      ],
+      "title": "补充包 剧场版「Fate/stay night [Heaven's Feel]」",
+      "type": "补充包",
+      "fee": "",
+      "people": "",
+      "confidence": 99,
+      "reason": "Bushiroad_TCG 原始动态明确写明简体中文版补充包于 2026 年 12 月 25 日发售。",
+      "postCount": 2,
+      "generatedTitle": "补充包 剧场版「Fate/stay night [Heaven's Feel]」",
+      "originalTitle": "补充包剧场版「Fate/stay night [Heaven's Feel]」",
+      "sourceTypes": [
+        "news"
+      ],
+      "time": "",
+      "language": "简中",
+      "titleIsManual": false
+    },
+    {
+      "sourceType": "news",
       "id": "event:航海王:2026-12-26:航海王卡牌对战旗舰战ex上海站信息公开！",
       "kind": "event",
       "date": "2026-12-26",
@@ -67036,50 +66076,6 @@
         "news"
       ],
       "generatedTitle": "中国大陆「游戏王」巡回赛2026 简体中文第六站——杭州站",
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2026-12-26:黑白专题硬币展示框开放线下预约",
-      "kind": "product",
-      "date": "2026-12-26",
-      "endDate": "2026-12-26",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "Pokemon宝可梦微博",
-      "sourceUrl": "https://weibo.com/6305628151/RpPFZCy47",
-      "sources": [
-        {
-          "type": "news",
-          "name": "Pokemon宝可梦微博",
-          "url": "https://weibo.com/6305628151/RpPFZCy47"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-11-04",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦# “黑白专题硬币收藏艺术展示框”将于2026年11月6日起开放线下预约。 硬币展示框采用黑白配色，共设置有156个硬币槽，槽内印有宝可梦剪影，对应合众地区156种宝可梦主题硬币。看着这些熟悉的宝可梦，是否让你回想起在合众地区的冒险经历呢？ 预约期间 2026年11月6日（周五）—11月22日（周日） 预约地点全国范围内的宝可梦官方卡牌道馆及部分宝可梦官方慢闪店&快闪店。 预约方式请根据现场工作人员的引导进行预约。预",
-      "postKeys": [
-        "8787:weibo-6305628151-RpPFZCy47"
-      ],
-      "title": "黑白专题硬币展示框开放线下预约",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2026年12月下旬",
-      "postCount": 1,
-      "generatedTitle": "黑白专题硬币展示框开放线下预约",
-      "sourceTypes": [
-        "news"
-      ],
       "titleIsManual": false
     },
     {
@@ -67756,56 +66752,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:影之诗:2026-12-31:补充包学院大乱斗",
-      "kind": "product",
-      "date": "2026-12-31",
-      "endDate": "2026-12-31",
-      "precision": "month",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "影之诗",
-      "sourceName": "影之诗进化对决",
-      "sourceUrl": "https://www.bilibili.com/opus/1258245956863787013",
-      "sources": [
-        {
-          "type": "news",
-          "name": "影之诗进化对决",
-          "url": "https://www.bilibili.com/opus/1258245956863787013"
-        },
-        {
-          "type": "news",
-          "name": "影之诗进化对决",
-          "url": "https://www.bilibili.com/opus/1241544050983567378"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-12",
-      "image": "",
-      "excerpt": "#热点资讯##影之诗# 《影之诗：进化对决》补充包《学院大乱斗》预计将于12月上市！ 售前预订现已开启，欢迎各位主战者前往各大线下认证门店进行预订！",
-      "postKeys": [
-        "8787:1258245956863787013",
-        "8787:1241544050983567378"
-      ],
-      "title": "补充包《学院大乱斗》",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "12月上市",
-      "postCount": 2,
-      "generatedTitle": "补充包《学院大乱斗》",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:宝可梦:2027-01-01:prizepackseries",
       "kind": "product",
       "date": "2027-01-01",
@@ -67849,50 +66795,6 @@
       "reason": "2027 年 1 月 1 日",
       "postCount": 2,
       "generatedTitle": "Play! Pokémon Prize Pack Series Ten Revealed",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:航海王:2027-01-01:礼盒价格持续下跌",
-      "kind": "product",
-      "date": "2027-01-01",
-      "endDate": "2027-01-01",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "航海王",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1b6e16000000002501cf3c",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b1b6e16000000002501cf3c"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-11",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】12月10日资讯：海贼30周年+5周年补充包来袭？传说中的皮卡丘上架拍卖！ [一R]1.Pokeca指数图（PSA10） 日期：2026/12/10，指数：110,234日元较前一日变动：+292日元（+0.27%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/10，指数：86,423日元较前一日变动：+352日元（+0.41%） [二R]2.12月10日，海",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b1b6e16000000002501cf3c"
-      ],
-      "title": "礼盒价格持续下跌",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "1.1",
-      "postCount": 1,
-      "generatedTitle": "礼盒价格持续下跌",
       "sourceTypes": [
         "news"
       ],
@@ -67989,7 +66891,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:携战之境:2027-01-02:庄严拟像",
+      "id": "product:万智牌:2027-01-02:庄严拟像",
       "kind": "product",
       "date": "2027-01-02",
       "endDate": "2027-01-02",
@@ -67997,7 +66899,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "携战之境",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/labyrinth-solemn-simulacrum-bonus-card",
       "sources": [
@@ -68590,50 +67492,6 @@
       "reason": "2027年1月15日",
       "postCount": 1,
       "generatedTitle": "训练家的宝可梦",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-01-15:[二r]2.宝可梦简中",
-      "kind": "product",
-      "date": "2027-01-15",
-      "endDate": "2027-01-15",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b16210a0000000004026c27",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b16210a0000000004026c27"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-07",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】12月6日资讯：Magi卡店信用崩塌？海贼王触底反弹 [一R]1.Pokeca指数图（PSA10） 日期：2026/12/06，指数：111,539日元较前一日变动：-498日元（-0.44%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/06，指数：84,880日元较前一日变动：+2,787日元（+3.39%） [二R]2.宝可梦简中将于1月15日发售新弹“",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b16210a0000000004026c27"
-      ],
-      "title": "[二R]2.宝可梦简中",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "1月15日",
-      "postCount": 1,
-      "generatedTitle": "[二R]2.宝可梦简中",
       "sourceTypes": [
         "news"
       ],
@@ -69492,7 +68350,7 @@
         }
       ],
       "backendPort": 8787,
-      "status": "draft",
+      "status": "published",
       "publishedAt": "2026-12-25",
       "image": "",
       "excerpt": "#热点资讯##WS黑白双翼##黑白双翼##别当欧尼酱了！# 2027年1月22日发售的TCG Weiß Schwarz|黑白双翼补充包 「别当欧尼酱了！」今日的收录卡片介绍！",
@@ -70087,50 +68945,6 @@
       "originalTitle": "ブースターパック 魔法少女リリカルなのは EXCEEDS Gun Blaze Vengeance",
       "sourceTypes": [
         "official"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-01-30:12月1日资讯卖卡开始征税！",
-      "kind": "product",
-      "date": "2027-01-30",
-      "endDate": "2027-01-30",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0fafb8000000002c02950e",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b0fafb8000000002c02950e"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-02",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】12月1日资讯：卖卡开始征税！测试卡始作俑者被抓！ [一R]1.Pokeca指数图（PSA10） 日期：2026/12/01，指数：115,076日元较前一日变动：-1,227日元（-1.06%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/01，指数：83,306日元较前一日变动：-674日元（-0.80%） [二R]2.12月1日，一则消息引爆卡圈！202",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b0fafb8000000002c02950e"
-      ],
-      "title": "12月1日资讯：卖卡开始征税！",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "1 月 30 日 ",
-      "postCount": 1,
-      "generatedTitle": "12月1日资讯：卖卡开始征税！",
-      "sourceTypes": [
-        "news"
       ],
       "titleIsManual": false
     },
@@ -70747,7 +69561,7 @@
         }
       ],
       "backendPort": 8787,
-      "status": "draft",
+      "status": "published",
       "publishedAt": "2026-12-25",
       "image": "",
       "excerpt": "#热点资讯##航海王卡牌对战##OPCG# 【收录卡牌介绍】 该卡牌将收录于2027年1月30日发售的特别补充包【EB-06】EAST BLUE",
@@ -70821,7 +69635,7 @@
         }
       ],
       "backendPort": 8787,
-      "status": "draft",
+      "status": "published",
       "publishedAt": "2026-12-25",
       "image": "",
       "excerpt": "#热点资讯# 【每日一卡】 《幻兽帕鲁卡牌游戏》补充包第3弹「凌跃天际」将于2027年1月30日发售， 其中收录—— 「火花弹丸－桃旋鼬」（CBP03-001） 「莉莉的信念」（CBP03-067）",
@@ -70931,51 +69745,6 @@
       "generatedTitle": "パック EXパック CT-EXP01「PREMIUM MYSTERY BEST」",
       "sourceTypes": [
         "official"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-01-31:[三r]3.ptcg历年发售卡包一览如图",
-      "kind": "product",
-      "date": "2027-01-31",
-      "endDate": "2027-01-31",
-      "precision": "month",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6acc6ea3000000001801a457",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6acc6ea3000000001801a457"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-12",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】10月11日资讯：PSA官方拍卖逆天做价，火影忍者体验会新卡曝光 [一R]1.Pokeca指数图（PSA10） 日期：2026/10/11，指数：128,227日元较前一日变动：+1,012日元（+0.80%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/11，指数：112,594日元较前一日变动：+2,747日元（+2.50%） [二R]2.火影忍者先行体验会高级查",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6acc6ea3000000001801a457"
-      ],
-      "title": "[三R]3.PTCG历年发售卡包 一览如图",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "1月发售",
-      "postCount": 1,
-      "generatedTitle": "[三R]3.PTCG历年发售卡包 一览如图",
-      "originalTitle": "[三R]3.PTCG历年发售卡包一览如图",
-      "sourceTypes": [
-        "news"
       ],
       "titleIsManual": false
     },
@@ -71728,7 +70497,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:高达:2027-02-15:stardates",
+      "id": "product:万智牌:2027-02-15:stardates",
       "kind": "product",
       "date": "2027-02-15",
       "endDate": "2027-02-15",
@@ -71736,7 +70505,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "高达",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/most-expensive-mtg-stardates-cards",
       "sources": [
@@ -71765,51 +70534,6 @@
       "reason": "2.15",
       "postCount": 1,
       "generatedTitle": "Stardates",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-02-19:[二r]2.海贼王×ktwiz棒球联名活动将于9月1日开启！值得注意的是此次活动会售卖卡包，不过该卡类似于照片，从宣发图来看，尺寸应该会和tcg卡牌差不多，如果实物尺寸差不多",
-      "kind": "product",
-      "date": "2027-02-19",
-      "endDate": "2027-02-19",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6a91280700000000260052a6",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6a91280700000000260052a6"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-08-28",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】8月27日资讯：罗根保罗再带货？这张卡可能会起飞！ [一R]1.Pokeca指数图（PSA10） 日期：2026/08/27，指数：143,550日元较前一日变动：-1,936日元（-1.33%） [二R]2.海贼王 × KT wiz棒球联名活动将于9月1日开启！值得注意的是此次活动会售卖卡包，不过该卡类似于照片，从宣发图来看，尺寸应该会和TCG卡牌差不多，如果实物尺寸差不",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6a91280700000000260052a6"
-      ],
-      "title": "[二R]2.海贼王 × KT wiz棒球联名活动将于9月1日开启！值得注意的是此次活动会售卖卡包 ，不过该卡类似于照片，从宣发图来看，尺寸应该会和TCG卡牌差不多，如果实物尺寸差不多",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2027年2月19日",
-      "postCount": 1,
-      "generatedTitle": "[二R]2.海贼王 × KT wiz棒球联名活动将于9月1日开启！值得注意的是此次活动会售卖卡包 ，不过该卡类似于照片，从宣发图来看，尺寸应该会和TCG卡牌差不多，如果实物尺寸差不多",
-      "originalTitle": "[二R]2.海贼王 × KT wiz棒球联名活动将于9月1日开启！值得注意的是此次活动会售卖卡包，不过该卡类似于照片，从宣发图来看，尺寸应该会和TCG卡牌差不多，如果实物尺寸差不多",
       "sourceTypes": [
         "news"
       ],
@@ -72405,51 +71129,6 @@
       "postCount": 1,
       "generatedTitle": "补充包 第二弹跨弹战术支援（3/3）",
       "originalTitle": "补充包第二弹跨弹战术支援（3/3）",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-03-05:补充包将于明年5月起，每包涨幅30日元，来到230日元，1盒涨幅900日元。详见评论区",
-      "kind": "product",
-      "date": "2027-03-05",
-      "endDate": "2027-03-05",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6aeeb6ad0000000003000751",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6aeeb6ad0000000003000751"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-07",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】11月6日资讯：海贼王陨落？价值超千万卡牌被海关查获！ [一R]1.Pokeca指数图（PSA10） 日期：2026/11/06，指数：127,852日元较前一日变动：+504日元（+0.40%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/06，指数：99,818日元较前一日变动：-181日元（-0.18%） [二R]2.新加坡ICA樟宜机场查获一起海贼王卡",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6aeeb6ad0000000003000751"
-      ],
-      "title": "补充包 将于明年5月起，每包涨幅30日元，来到230日元，1盒涨幅900日元。（详见评论区）",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "3.5",
-      "postCount": 1,
-      "generatedTitle": "补充包 将于明年5月起，每包涨幅30日元，来到230日元，1盒涨幅900日元。（详见评论区）",
-      "originalTitle": "补充包将于明年5月起，每包涨幅30日元，来到230日元，1盒涨幅900日元。（详见评论区）",
       "sourceTypes": [
         "news"
       ],
@@ -73168,50 +71847,6 @@
       "titleIsManual": false
     },
     {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-04-11:[四r]4.11月",
-      "kind": "product",
-      "date": "2027-04-11",
-      "endDate": "2027-04-11",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae16788000000003402a34d",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6ae16788000000003402a34d"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-28",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】10月27日资讯：宝可梦大集结宣布关服！游戏王惊现空白卡 [一R]1.Pokeca指数图（PSA10） 日期：2026/10/27，指数：125,497日元较前一日变动：+228日元（+0.18%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/27，指数：98,078日元较前一日变动：-288日元（-0.29%） [二R]2.煤炉上架1张错版游戏王卡，售价780万日元",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6ae16788000000003402a34d"
-      ],
-      "title": "[四R]4.11月",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "4.11",
-      "postCount": 1,
-      "generatedTitle": "[四R]4.11月",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
       "id": "official:gundam:b1baa304",
       "kind": "product",
       "sourceType": "official",
@@ -73250,51 +71885,6 @@
       "generatedTitle": "Unicorn Awakening [ST15]",
       "sourceTypes": [
         "official"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:携战之境:2027-04-23:补充包官宣",
-      "kind": "product",
-      "date": "2027-04-23",
-      "endDate": "2027-04-23",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "携战之境",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b1236c1000000001203f6e9",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b1236c1000000001203f6e9"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-04",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】12月3日资讯：震惊！X光机真能“透视”盒子？ [一R]1.Pokeca指数图（PSA10） 日期：2026/12/03，指数：112,915日元较前一日变动：-927日元（-0.81%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/03，指数：83,387日元较前一日变动：+138日元（+0.17%） [二R]2.美版烧烧果实PSA10上架Goldin拍卖，",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b1236c1000000001203f6e9"
-      ],
-      "title": "补充包 官宣",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "2027年4月23日",
-      "postCount": 1,
-      "generatedTitle": "补充包 官宣",
-      "originalTitle": "补充包官宣",
-      "sourceTypes": [
-        "news"
       ],
       "titleIsManual": false
     },
@@ -73616,138 +72206,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2027-05-10:ex13",
-      "kind": "product",
-      "date": "2027-05-10",
-      "endDate": "2027-05-10",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac7495e000000001a0243b5",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6ac7495e000000001a0243b5"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-08",
-      "image": "",
-      "excerpt": "#热点资讯##数码宝贝##金牌卡讯##卡牌# 【金牌卡报】10月7日资讯：假卡呐喊皮重出江湖！宝可梦30周年P10陆续成交 [一R]1.Pokeca指数图（PSA10） 日期：2026/10/07，指数：110,724日元较前一日变动：+2,800日元（+2.59%） 海贼王卡牌市场指数图（PSA10） 日期：2026/10/07，指数：113,491日元较前一日变动：-461日元（-0.40%） [二R]2.卡店开放数码宝贝ex13买",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6ac7495e000000001a0243b5"
-      ],
-      "title": "EX13",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "5.10",
-      "postCount": 1,
-      "generatedTitle": "EX13",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-05-12:[四r]4.再次辟谣！昨日金牌辟谣了rgb喷火龙",
-      "kind": "product",
-      "date": "2027-05-12",
-      "endDate": "2027-05-12",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6b21ffb9000000001003c790",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6b21ffb9000000001003c790"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-12-16",
-      "image": "",
-      "excerpt": "#热点资讯##航海王卡牌对战##金牌卡讯##卡牌# 【金牌卡报】12月15日资讯：补充包也能被“照”？首张P10海贼四周年隐藏上拍！ [一R]1.Pokeca指数图（PSA10） 日期：2026/12/15，指数：113,727日元较前一日变动：+2,012日元（+1.80%） 海贼王卡牌市场指数图（PSA10） 日期：2026/12/15，指数：84,914日元较前一日变动：-441日元（-0.52%） [二R]2.海贼四周年隐藏路飞",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6b21ffb9000000001003c790"
-      ],
-      "title": "[四R]4.再次辟谣！昨日金牌辟谣了RGB喷火龙",
-      "type": "补充包",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "5.12",
-      "postCount": 1,
-      "generatedTitle": "[四R]4.再次辟谣！昨日金牌辟谣了RGB喷火龙",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:宝可梦:2027-05-21:[四r]4.据知情人士爆料",
-      "kind": "product",
-      "date": "2027-05-21",
-      "endDate": "2027-05-21",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "金牌卡讯小红书",
-      "sourceUrl": "https://www.xiaohongshu.com/explore/6afd1fb50000000023011836",
-      "sources": [
-        {
-          "type": "news",
-          "name": "金牌卡讯小红书",
-          "url": "https://www.xiaohongshu.com/explore/6afd1fb50000000023011836"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-11-18",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##金牌卡讯##卡牌# 【金牌卡报】11月17日资讯：小偷冒充工作人员偷卡！火影忍者卡牌流出！ [一R]1.Pokeca指数图（PSA10） 日期：2026/11/17，指数：127,398日元较前一日变动：+293日元（+0.23%） 海贼王卡牌市场指数图（PSA10） 日期：2026/11/17，指数：94,065日元较前一日变动：-479日元（-0.51%） [二R]2.宝可梦美版M7确认偷跑，海外卡友已在卡店",
-      "postKeys": [
-        "8787:xhs-632778990000000023038994-6afd1fb50000000023011836"
-      ],
-      "title": "[四R]4.据知情人士爆料",
-      "type": "构筑/预组",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "5月21日",
-      "postCount": 1,
-      "generatedTitle": "[四R]4.据知情人士爆料",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "product:宝可梦:2027-05-21:补充包和其他好东西",
       "kind": "product",
       "date": "2027-05-21",
@@ -73838,7 +72296,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:高达:2027-05-24:洛温蚀",
+      "id": "product:万智牌:2027-05-24:洛温蚀",
       "kind": "product",
       "date": "2027-05-24",
       "endDate": "2027-05-24",
@@ -73846,7 +72304,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "高达",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/magic-con-tokyo-bloom-tender-promo",
       "sources": [
@@ -74060,52 +72518,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:游戏王:2027-06-08:各套装的特典卡是9月26日发售卡包originalartworkcollection收录卡的utr版本",
-      "kind": "product",
-      "date": "2027-06-08",
-      "endDate": "2027-06-08",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "游戏王",
-      "sourceName": "NW游戏王区",
-      "sourceUrl": "https://www.bilibili.com/opus/1264154324294959141",
-      "sources": [
-        {
-          "type": "news",
-          "name": "NW游戏王区",
-          "url": "https://www.bilibili.com/opus/1264154324294959141"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-28",
-      "image": "",
-      "excerpt": "#热点资讯##游戏王##游戏王OCG# YAS1 YAS2 YAS3 商品实物 2026/10/末遊☆戯☆王 ORIGINAL ARTWORK DUEL SET －遊戯編－ 遊☆戯☆王 ORIGINAL ARTWORK DUEL SET －城之内編－ 遊☆戯☆王 ORIGINAL ARTWORK DUEL SET －海馬編－ 各价格：4950日元（含税） 各内容： 再现卡组 ×1 决斗者卡套 ×100 骰子 ×1 决斗者硬币 ×1 卡盒",
-      "postKeys": [
-        "8787:1264154324294959141"
-      ],
-      "title": "·各套装的特典卡是9月26日发售卡包 ORIGINAL ARTWORK COLLECTION收录卡的UTR版本",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 80,
-      "reason": "6月8日",
-      "postCount": 1,
-      "generatedTitle": "·各套装的特典卡是9月26日发售卡包 ORIGINAL ARTWORK COLLECTION收录卡的UTR版本",
-      "originalTitle": "·各套装的特典卡是9月26日发售卡包ORIGINAL ARTWORK COLLECTION收录卡的UTR版本",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
-      "id": "product:携战之境:2027-07-09:万智牌2027年首个新系列",
+      "id": "product:万智牌:2027-07-09:万智牌2027年首个新系列",
       "kind": "product",
       "date": "2027-07-09",
       "endDate": "2027-07-09",
@@ -74113,7 +72526,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "携战之境",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/terrors-of-the-abyss-leak",
       "sources": [
@@ -74382,7 +72795,7 @@
     },
     {
       "sourceType": "news",
-      "id": "product:携战之境:2027-08-06:超越宇宙",
+      "id": "product:万智牌:2027-08-06:超越宇宙",
       "kind": "product",
       "date": "2027-08-06",
       "endDate": "2027-08-06",
@@ -74390,7 +72803,7 @@
       "displayDate": "",
       "reservationFrom": "",
       "reservationTo": "",
-      "brand": "携战之境",
+      "brand": "万智牌",
       "sourceName": "MTG Rocks万智牌新闻",
       "sourceUrl": "https://mtgrocks.com/mtg-star-wars-announcement",
       "sources": [
@@ -74427,8 +72840,8 @@
   ],
   "pagination": {
     "page": 1,
-    "pageSize": 1528,
-    "total": 1528,
+    "pageSize": 1492,
+    "total": 1492,
     "totalPages": 1
   }
 }

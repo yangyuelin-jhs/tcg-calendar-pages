@@ -421,8 +421,8 @@
     ],
     "count": 964
   },
-  "fromMemoryCache": true,
-  "fromDiskCache": false,
+  "fromMemoryCache": false,
+  "fromDiskCache": true,
   "staleDiskCache": false,
   "totals": {
     "posts": 26970,
@@ -53983,7 +53983,7 @@
       "postKeys": [
         "8787:1260019711800770560"
       ],
-      "title": "符文战场补充包及系列预组套装",
+      "title": "「辉耀群星」补充包及系列预组",
       "type": "补充包/预组",
       "city": "",
       "address": "",
@@ -53993,9 +53993,9 @@
       "confidence": 99,
       "reason": "2026年10月23日",
       "postCount": 1,
-      "generatedTitle": "符文战场补充包及系列预组套装",
-      "titleAuditReason": "从正文提取补充包与系列预组商品。",
-      "originalTitle": "符文战场：英雄联盟对战卡牌",
+      "generatedTitle": "「辉耀群星」补充包及系列预组",
+      "titleAuditReason": "从正文提取第五弹「辉耀群星」补充包及系列预组商品。",
+      "originalTitle": "符文战场补充包及系列预组套装",
       "sourceTypes": [
         "news"
       ],

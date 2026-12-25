@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T06:36:44.646Z",
+  "generatedAt": "2026-12-25T08:11:32.815Z",
   "sourceStats": [
     {
       "name": "国内资讯后台",
       "port": 8787,
       "file": "D:\\jihuanshe-local-admin\\data\\posts.json",
-      "fileCount": 11296,
+      "fileCount": 11303,
       "apiCount": 0
     },
     {
@@ -421,17 +421,17 @@
     ],
     "count": 964
   },
-  "fromMemoryCache": true,
+  "fromMemoryCache": false,
   "fromDiskCache": false,
   "staleDiskCache": false,
   "totals": {
-    "posts": 26898,
-    "all": 1492,
-    "product": 1263,
+    "posts": 26905,
+    "all": 1491,
+    "product": 1262,
     "event": 229,
-    "news": 508,
+    "news": 507,
     "official": 1065,
-    "filtered": 1492
+    "filtered": 1491
   },
   "brands": [
     "宝可梦",
@@ -948,9 +948,9 @@
     },
     {
       "month": "2027-01",
-      "product": 53,
+      "product": 52,
       "event": 4,
-      "total": 57
+      "total": 56
     },
     {
       "month": "2027-02",
@@ -57795,9 +57795,14 @@
       "reservationFrom": "",
       "reservationTo": "",
       "brand": "宝可梦",
-      "sourceName": "b站宝可梦简中",
-      "sourceUrl": "https://www.bilibili.com/opus/1264905666547417090",
+      "sourceName": "Pokemon宝可梦微博",
+      "sourceUrl": "https://weibo.com/6305628151/RpPtOBp41",
       "sources": [
+        {
+          "type": "news",
+          "name": "Pokemon宝可梦微博",
+          "url": "https://weibo.com/6305628151/RpPtOBp41"
+        },
         {
           "type": "news",
           "name": "b站宝可梦简中",
@@ -57810,11 +57815,12 @@
         }
       ],
       "backendPort": 8787,
-      "status": "draft",
-      "publishedAt": "2026-10-30",
+      "status": "published",
+      "publishedAt": "2026-11-04",
       "image": "",
-      "excerpt": "#热点资讯##宝可梦# 全新特典卡即将登场！ 全新补充包“黑雷奔流”“白焰迸涌”将于11月6日正式发售！伴随着补充包“黑雷奔流”“白焰迸涌”的发售，全新特典卡也将同步登场。 2026年11月6日起，训练家将会见到如下全新特典卡包： 宝可梦集换式卡牌游戏朱&紫活动特别包第六弹可通过线下参加宝可梦卡牌道馆活动或完成“宝可梦卡牌会员”小程序内设置的会员任务获得。 宝可梦集换式卡牌游戏朱&紫活动奖赏包第六弹仅可通过线下参加宝可梦卡牌道馆活动获得",
+      "excerpt": "#热点资讯##宝可梦##宝可梦官方旗舰店##宝可梦官方卡牌道馆# 宝可梦商品速报发售时间：2026年11月6日 10:00 黑白交汇，合众共乐！ 宝可梦卡牌全新商品“黑雷奔流”“白焰迸涌”补充包、硬币套装、收藏卡册、硬币收藏册，以及黑白专题拼图冰箱贴套装和能量套装即将上新。 ※“黑白专题硬币收藏艺术展示框”将于2026年11月6日起于全国范围内的宝可梦官方卡牌道馆及部分宝可梦官方快闪店&慢闪店开启预约，具体预约方法请见后续公告。 神游奇",
       "postKeys": [
+        "8787:weibo-6305628151-RpPtOBp41",
         "8787:1264905666547417090",
         "8877:651488faa29dbe70"
       ],
@@ -57826,10 +57832,9 @@
       "prize": "",
       "people": "",
       "confidence": 99,
-      "reason": "2026年11月6日",
-      "postCount": 2,
+      "reason": "宝可梦官方微博正文明确写明白焰迸涌硬币套装于 2026 年 11 月 6 日 10:00 发售，修正误推为 2027 年 1 月 6 日的日期。",
+      "postCount": 3,
       "generatedTitle": "补充包“黑雷奔流”“白焰迸涌”",
-      "originalTitle": "补充包“黑雷奔流”“白焰迸涌",
       "sourceTypes": [
         "news"
       ],
@@ -67047,50 +67052,6 @@
     },
     {
       "sourceType": "news",
-      "id": "product:宝可梦:2027-01-06:白焰迸涌",
-      "kind": "product",
-      "date": "2027-01-06",
-      "endDate": "2027-01-06",
-      "precision": "day",
-      "displayDate": "",
-      "reservationFrom": "",
-      "reservationTo": "",
-      "brand": "宝可梦",
-      "sourceName": "Pokemon宝可梦微博",
-      "sourceUrl": "https://weibo.com/6305628151/RpPtOBp41",
-      "sources": [
-        {
-          "type": "news",
-          "name": "Pokemon宝可梦微博",
-          "url": "https://weibo.com/6305628151/RpPtOBp41"
-        }
-      ],
-      "backendPort": 8787,
-      "status": "published",
-      "publishedAt": "2026-11-04",
-      "image": "",
-      "excerpt": "#热点资讯##宝可梦##宝可梦官方旗舰店##宝可梦官方卡牌道馆# 宝可梦商品速报发售时间：2026年11月6日 10:00 黑白交汇，合众共乐！ 宝可梦卡牌全新商品“黑雷奔流”“白焰迸涌”补充包、硬币套装、收藏卡册、硬币收藏册，以及黑白专题拼图冰箱贴套装和能量套装即将上新。 ※“黑白专题硬币收藏艺术展示框”将于2026年11月6日起于全国范围内的宝可梦官方卡牌道馆及部分宝可梦官方快闪店&慢闪店开启预约，具体预约方法请见后续公告。 神游奇",
-      "postKeys": [
-        "8787:weibo-6305628151-RpPtOBp41"
-      ],
-      "title": "白焰迸涌",
-      "type": "商品套装",
-      "city": "",
-      "address": "",
-      "fee": "",
-      "prize": "",
-      "people": "",
-      "confidence": 99,
-      "reason": "1 月 6 日 ",
-      "postCount": 1,
-      "generatedTitle": "白焰迸涌",
-      "sourceTypes": [
-        "news"
-      ],
-      "titleIsManual": false
-    },
-    {
-      "sourceType": "news",
       "id": "event:游戏王:2027-01-09:中国大陆游戏王巡回赛2026第三站—西安站",
       "kind": "event",
       "date": "2027-01-09",
@@ -72840,8 +72801,8 @@
   ],
   "pagination": {
     "page": 1,
-    "pageSize": 1492,
-    "total": 1492,
+    "pageSize": 1491,
+    "total": 1491,
     "totalPages": 1
   }
 }
